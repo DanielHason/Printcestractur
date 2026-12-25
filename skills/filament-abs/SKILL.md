@@ -33,6 +33,7 @@ Tough, heat-resistant and easy to finish. It shrinks as it cools, so it needs a 
 | A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
 | X1C | Good | Small and medium parts. Closed, bed at 100–110 °C, 15–20 min soak, auxiliary fan off |
 | H2S | Ideal | 60 °C chamber. The first choice for ABS over 256 mm; brim and soak for full-size parts |
+| H2C | Ideal | 60 °C chamber, either side |
 
 ## Starting settings
 

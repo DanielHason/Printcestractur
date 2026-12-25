@@ -33,6 +33,7 @@ Very stiff, very heat-resistant (deflects at about 205 °C on annealed specimens
 | A2L | Not recommended | Bambu's printer specification excludes it, although its fibre guide allows PET-CF on any printer. Small parts only, 0.6 mm hardened, glue |
 | X1C | Fair | 0.6 mm nozzle, external spool, small and medium parts |
 | H2S | Ideal | 0.6 mm nozzle, glue, external dry feed |
+| H2C | Good | **Left hotend only**, 0.6 mm preferred, external dry feed |
 
 ## Starting settings
 

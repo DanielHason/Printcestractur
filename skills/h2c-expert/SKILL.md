@@ -40,6 +40,7 @@ Bambu's own profiles use a 60 °C chamber for ABS, ASA, PC and fibre-filled nylo
 1. List materials, then colours. Give each one a hotend: up to seven without purging the nozzle.
 2. Put the model's main material on one side and the support interface on the other. This is the fastest pairing.
 3. **All hotends in a print must have the same diameter.** The 0.2 and 0.6 mm hotends in the box are for whole prints at that size. Bambu estimates mixed sizes for February 2027, or March 2027 with a Filament Track Switch: check the release notes.
+   Standard and high-flow hotends of one size can work together.
 4. Count what the user owns. The box has four 0.4 mm induction hotends plus one 0.2 and one 0.6 mm, so five colours at 0.4 mm are possible at once with the left nozzle. Seven need two more.
 5. Colours beyond the hotends purge as on any other printer. Put the rarest colours there.
 6. A small prime tower is still printed. Leave room for it.
@@ -50,13 +51,13 @@ Bambu's own profiles use a 60 °C chamber for ABS, ASA, PC and fibre-filled nylo
 |---|---|
 | PET-CF, PPA-CF, PPS-CF | **Left only**: these brittle filaments can snap in the tube on the right side |
 | TPU 85A | **Right only**, standard 0.6 or 0.8 mm hotend. It clogs the left one |
-| TPU 90A and 95A HF | Either side, standard 0.4 mm or larger |
+| TPU 90A and 95A HF | Either side, standard 0.4 mm or larger. Left from firmware 01.02.00.00 |
 | Soft TPU with a rigid material | TPU right, rigid left. The rack alone cannot mix them, because TPU cannot be unloaded automatically |
 | Everything else | Either side |
 
 Some shops list 85A as unsupported; the table follows Bambu's guide. Reports of TPU trouble on the H2C are frequent. Use current firmware and 0.6 mm, print 30–50% slower, and test before a long job. Per-material ratings are in each filament skill.
 
-**Do not mix hot and cool materials.** Bambu Studio blocks jobs that combine a high-temperature filament (ABS, ASA, PC, nylon, PET, PPA, PPS) with a low-temperature one (PLA, PETG, TPU, PVA). So support for ABS or nylon must be a high-temperature material too.
+**Do not mix hot and cool materials.** Bambu's guide rules out jobs that combine a high-temperature filament (ABS, ASA, PC, nylon, PET, PPA, PPS) with a low-temperature one (PLA, PETG, TPU, PVA). Since version 2.9.1 Bambu Studio only warns about it, so check it yourself. So support for ABS or nylon must be a high-temperature material too.
 
 **PVA:** works with PLA on either side. Never print PVA on one side and PETG on the other: the hot bed softens the PVA and clogs it.
 

@@ -25,7 +25,7 @@ High flow pays off on large, simple parts, which is what this printer is for. Sm
 
 **Trap:** Bambu does not recommend the 0.4 mm high-flow nozzle for fibre-filled filament, although it is hardened. For fibre use 0.6 mm.
 
-Firmware 01.03.00.00 also added support for E3D's high-flow hotend. Confirm the H2S version on the store page before buying.
+E3D's high-flow hotend is supported in 0.4 and 0.6 mm, with firmware 01.03.00.00 and Bambu Studio 2.8.2 or later.
 
 After a change: seat the clip fully, set size and flow type, and recalibrate. A clip that is not closed causes homing faults and scraping.
 

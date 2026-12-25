@@ -45,6 +45,7 @@ Bambu lists PLA, PETG, TPU and their support materials, plus PLA-CF and PETG-CF 
 General goals, walls and first layer: the `x2d-expert` slicing reference, without its two-nozzle section. Single-nozzle supports and colour waste: the `p1s-expert` slicing reference. Differences:
 
 - **Ironing:** owners reported failed prints with ironing on the A2L, traced to commands added by the slicer. Leave it off unless the current release notes say that it is fixed.
+- The bed soaks before levelling, and longer when parts sit near the edge. Bambu Studio 2.8.2 shows these areas: place parts towards the middle.
 - For large parts, a 0.6 mm nozzle with 0.3 mm layers saves the most time. The hotend melts less than the H series, so check maximum flow.
 - Use a brim, and plate adhesive approved for Bambu plates, on large PETG parts.
 - "Cancel object" stops working above 64 objects on a plate.

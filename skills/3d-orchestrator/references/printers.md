@@ -33,6 +33,8 @@ Hotends fit only inside a family, whatever the thread or size looks like.
 | P1 and X1 | P1S, X1C |
 | A series | A1, A1 mini, A2L |
 
+E3D's high-flow hotend, 0.4 and 0.6 mm, is supported on the H2D, H2S, X2D, P2S and the left side of the H2C, from Bambu Studio 2.8.2.
+
 ## Match the job to the printer
 
 Use this when the user owns more than one printer, or asks which to buy.

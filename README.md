@@ -12,7 +12,7 @@ In Claude Code:
 /plugin install printcestractur --marketplace DanielHason/Printcestractur
 ```
 
-In the Claude app, and for older versions, see the [quick start](QUICKSTART.md).
+In the Claude app, and for older versions, see the [quick start](QUICKSTART.md). בעברית: [התחלה מהירה](QUICKSTART.he.md).
 
 ## Workflows
 

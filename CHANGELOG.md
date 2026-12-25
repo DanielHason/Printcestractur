@@ -2,6 +2,10 @@
 
 This project uses [semantic versioning](https://semver.org).
 
+## Unreleased
+
+- Quick start in Hebrew
+
 ## 1.0.0 - 2026-12-25
 
 First release.

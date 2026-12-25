@@ -26,6 +26,8 @@ Very stiff, very heat-resistant (deflects at about 205 °C on annealed specimens
 | X2D main nozzle | Good | External spool. 0.6 mm hardened nozzle preferred |
 | X2D auxiliary nozzle | No | Keep fibre grades off it |
 | P3C | Fair | External spool recommended. Small and medium parts |
+| P1S | Not on stock parts | Only with the hardened hotend and gears; 0.6 mm, external spool |
+| P2S | Fair | On Bambu's supported list. 0.6 mm nozzle, external spool, small and medium parts |
 
 ## Starting settings
 
@@ -85,6 +87,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu support guide](https://wiki.bambulab.com/en/software/bambu-studio/support)

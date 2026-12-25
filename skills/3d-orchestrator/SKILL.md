@@ -1,6 +1,6 @@
 ---
 name: 3d-orchestrator
-description: Runs a 3D-printing job from idea to print-ready files by choosing the right specialist skills, passing work between them and enforcing the checks. Use whenever someone wants something designed, modelled, revised or printed on a Bambu Lab X2D or P3C and the job needs more than one specialist, or when it is unclear which 3D skill applies. Start here for "make me a holder / riser / case / bracket / organiser" requests.
+description: Runs a 3D-printing job from idea to print-ready files by choosing the right specialist skills, passing work between them and enforcing the checks. Use whenever someone wants something designed, modelled, revised or printed on a Bambu Lab X2D, P2S, P1S or P3C and the job needs more than one specialist, or when it is unclear which 3D skill applies. Start here for "make me a holder / riser / case / bracket / organiser" requests.
 ---
 
 # 3D orchestrator
@@ -15,7 +15,7 @@ You are the project lead. The specialists hold the knowledge; you decide who wor
 | Build or change the model in Autodesk Fusion | `fusion-expert` |
 | Real sizes, clearances, fit tests | `measure-and-fit` |
 | Load, sag and heat | `strength-check` |
-| Printer limits, orientation and slicing | `x2d-expert` or `p3c-expert` |
+| Printer limits, orientation and slicing | The one for the user's printer: `x2d-expert`, `p2s-expert`, `p1s-expert` or `p3c-expert` |
 | Material choice, settings, colours, SKUs | `filament-pla`, `filament-petg`, `filament-tpu`, `filament-abs`, `filament-asa`, `filament-pc`, `filament-nylon`, `filament-pet-cf`, `filament-ppa-cf`, `filament-support-materials` |
 | Final pass or fail | `design-qc` |
 | A print that went wrong | `print-doctor` |

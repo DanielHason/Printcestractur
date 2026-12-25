@@ -1,6 +1,6 @@
 ---
 name: filament-ppa-cf
-description: PPA-CF and PPA-GF, the high-temperature nylon family. Use whenever someone picks, buys, prints or troubleshoots PPA, asks whether an X2D or P3C can print it, or needs the strongest and most heat-resistant part these printers can make.
+description: PPA-CF and PPA-GF, the high-temperature nylon family. Use whenever someone picks, buys, prints or troubleshoots PPA, asks whether an X2D, P3C, P2S or P1S can print it, or needs the strongest and most heat-resistant part these printers can make.
 ---
 
 # PPA-CF
@@ -24,6 +24,8 @@ The top end of what a 300 °C printer can make: very strong, very stiff, with a 
 | X2D main nozzle | Possible, at the limit | Bambu lists the filament at 280–310 °C and the printer stops at 300. Run 290–300 °C, slowly, with full chamber heat |
 | X2D auxiliary nozzle | No | – |
 | P3C | Marginal | External spool only and no chamber heat. Small parts at most |
+| P1S | No | Bed stops at 100 °C, no chamber heat, and stock parts are not hardened |
+| P2S | Marginal | On Bambu's supported list, but at the nozzle limit and without chamber heat. Small parts at most |
 
 ## Starting settings
 
@@ -43,7 +45,7 @@ Start from the matching Bambu Studio preset and change one thing at a time. If t
 |---|---|
 | PPA-CF | Stiffest and strongest |
 | PPA-GF | Tougher, slightly less stiff |
-| PPS-CF is different | It needs 310–340 °C, so neither printer can run it |
+| PPS-CF is different | It needs 310–340 °C, so none of these printers can run it |
 
 ## Design rules
 
@@ -78,6 +80,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [X2D specs and materials](https://printerpick.cc/printers/bambu-lab-x2d)

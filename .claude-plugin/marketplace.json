@@ -1,0 +1,12 @@
+{
+  "name": "printcestractur",
+  "owner": { "name": "DanielHason" },
+  "metadata": { "description": "3D-printing skills for Claude" },
+  "plugins": [
+    {
+      "name": "printcestractur",
+      "source": "./",
+      "description": "20 specialist skills and 5 workflows that take a 3D-printed product from idea to checked, print-ready files."
+    }
+  ]
+}

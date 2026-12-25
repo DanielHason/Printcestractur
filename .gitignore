@@ -1,0 +1,37 @@
+# Private notes: your second brain never belongs in this repository
+3D Print Brain/
+3d-print-brain/
+my-brain/
+
+# Models and print files
+*.stl
+*.3mf
+*.step
+*.stp
+*.f3d
+*.f3z
+*.gcode
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local Claude settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Source data cloned for the catalogue build
+open-filament-database/
+
+# Python, builds, editors and systems
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.zip
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

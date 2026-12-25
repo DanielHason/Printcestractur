@@ -45,7 +45,8 @@ Start from the matching Bambu Studio preset and change one thing at a time. If t
 | Top Z distance | 0 mm with a true partner material; about 0.2 mm with the same material |
 | Top interface spacing | 0 mm |
 | Interface layers | 2–3 |
-| PVA | 55 °C drying for 8 h, required; feed dry |
+| PVA | 55 °C drying for 8 h, required; feed dry. Bottom Z distance 0 under PLA |
+| Support style | Accept Bambu Studio's offer for support materials: hybrid tree, interlaced rectilinear, no bottom interface |
 | Interface pattern | Concentric or rectilinear; follow the slicer prompt |
 
 ## Sub-types
@@ -70,7 +71,7 @@ Heat deflection figures are lab values at a light load, not safe working tempera
 
 ## Supports
 
-Never pair materials whose temperatures clash. On the H2C, Bambu Studio blocks high-temperature filament (ABS, ASA, PC, nylon, PET, PPA, PPS) together with low-temperature filament (PLA, PETG, TPU, PVA, BVOH). Follow the same rule on every printer with chamber heat. Bambu warns that Support for PLA under ABS, ASA, PC or nylon can clog the nozzle.
+Never pair materials whose temperatures clash. Bambu's H2C guide rules out high-temperature filament (ABS, ASA, PC, nylon, PET, PPA, PPS) together with low-temperature filament (PLA, PETG, TPU, PVA, BVOH). Since version 2.9.1 Bambu Studio only warns. Follow the same rule on every printer with chamber heat. Bambu warns that Support for PLA under ABS, ASA, PC or nylon can clog the nozzle.
 
 ## Common failures
 
@@ -98,6 +99,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- Bambu Studio [2.9.1](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-9-1), [2.8.2](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-8-2-60), [2.0.0](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-0-0)
 - [Bambu H2C filament guide](https://wiki.bambulab.com/en/h2c/h2c-filament-printing-guide)
 - Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)

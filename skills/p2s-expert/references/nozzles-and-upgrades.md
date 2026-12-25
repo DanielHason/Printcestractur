@@ -27,7 +27,7 @@ High flow pays off on large, simple parts. Small or detailed parts are limited b
 
 These hotends are rated to 350 °C, but the printer still stops at 300 °C. A better nozzle does not unlock PPS.
 
-E3D's ObXiDian 500 is sold by third parties for this family. P2S firmware 01.03.00.00 added support for E3D's high-flow hotend. Confirm the P2S version and the slicer profile before buying.
+E3D's ObXiDian 500 is sold by third parties for this family. P2S firmware 01.03.00.00 added support for E3D's high-flow hotend. Bambu Studio 2.8.2 or later has the profile, for 0.4 and 0.6 mm only. Confirm the P2S version before buying.
 
 After a change: set size and flow type on the printer and in the slicer, then run flow calibration.
 

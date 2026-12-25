@@ -28,7 +28,8 @@ Load a specialist only when its step comes up. Loading them all wastes the user'
 1. Get the exact printer from the chat, the job card or the second brain. If it is still unknown, ask. Similar names are different machines, and a wrong guess spoils sizes, materials and settings.
 2. Open the [printer index](references/printers.md) and load only that printer's skill, plus its `nozzles-and-upgrades` reference when nozzles, fibre or accessories matter.
 3. Give the printer's limits to the others: bed size and blocked areas to `product-designer` and `fusion-expert`, chamber and heat to the filament choice, the `--bed` values to `design-qc`.
-4. If the user has several printers, or the design is for sharing, design for the smallest bed and the least capable printer on the list, and say so.
+4. For slicer features and slicer faults on any printer, use the `bambu-studio` reference of `x2d-expert`, and ask for the Bambu Studio version.
+5. If the user has several printers, or the design is for sharing, design for the smallest bed and the least capable printer on the list, and say so.
 
 ## Pick the workflow
 

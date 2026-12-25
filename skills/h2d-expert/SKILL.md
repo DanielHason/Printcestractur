@@ -68,6 +68,7 @@ Per-material ratings and pairs are in the filament skills.
 ## Slicing, nozzles and upkeep
 
 - General goals, walls, first layer and two-nozzle supports: the `x2d-expert` slicing reference. The X2D's speed limit on its auxiliary nozzle does not apply here.
+- Optional clumping detection adds a tower of 20 layers and blocks a strip along one edge of the plate, shown in the slicer. Leave room for it on full plates.
 - Finish a multi-part project on one firmware version. A 2026 update changed how round holes are compensated, which changes fits.
 - Every nozzle and upgrade option, including TPU, laser and cutting: [references/nozzles-and-upgrades.md](references/nozzles-and-upgrades.md)
 - Maintenance and known issues: [references/upkeep.md](references/upkeep.md)

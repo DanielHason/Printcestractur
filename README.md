@@ -86,7 +86,7 @@ Every skill also works on its own. For example, ask "which PETG suits a drawer, 
 | H2D | Large, two equal nozzles, heated chamber: two-material and engineering parts |
 | H3C | Large nine-tool changer with a heated chamber: many materials, mixed nozzle sizes, soft TPU |
 
-Each guide covers limits, slicing, nozzles, upgrades, maintenance and known issues.
+One shared page covers Bambu Studio by version for all of them. Each guide covers limits, slicing, nozzles, upgrades, maintenance and known issues.
 
 ## What makes it careful
 

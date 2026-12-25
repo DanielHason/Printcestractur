@@ -12,6 +12,7 @@ This project uses [semantic versioning](https://semver.org).
 - New printer guide: Bambu Lab H2C
 - New printer guide: Bambu Lab H2D and H2D Pro
 - New printer guide: Bambu Lab H3C
+- Bambu Studio guide by version, for all 12 printers, from every release note up to 2.9.2.65
 - Guide to two nozzle sizes in one print, for the H2D, P3C and H3C
 - PPS-CF guidance, in the PPA-CF skill
 - Fibre advice for the A series corrected

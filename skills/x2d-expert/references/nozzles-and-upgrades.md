@@ -21,6 +21,8 @@ Bambu's maximum flow figures for this family, in mm³/s:
 | 0.4 high flow | 40 | 48 | 32 |
 | 0.6 and 0.8 high flow | 40 | 40 | 40 |
 
+E3D's high-flow hotend is supported in 0.4 and 0.6 mm, from Bambu Studio 2.8.2.
+
 High flow pays off on large, simple parts. Small or detailed parts are limited by cooling and corners, so they gain little.
 
 **Trap:** the 0.4 mm high-flow nozzle is hardened, yet Bambu does not recommend it for fibre-filled filament. For fibre use 0.6 or 0.8 mm high flow, or a standard hardened nozzle.

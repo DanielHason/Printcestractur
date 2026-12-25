@@ -2,7 +2,7 @@
 
 This project uses [semantic versioning](https://semver.org).
 
-## Unreleased
+## 1.2.0 - 2026-12-26
 
 - New printer guide: Bambu Lab A1
 - New printer guide: Bambu Lab A1 mini
@@ -12,6 +12,8 @@ This project uses [semantic versioning](https://semver.org).
 - New printer guide: Bambu Lab H2C
 - New printer guide: Bambu Lab H2D and H2D Pro
 - New printer guide: Bambu Lab H3C
+- PPS-CF guidance, in the PPA-CF skill
+- Fibre advice for the A series corrected
 - Printer index for the orchestrator, and a check that every printer is connected to every skill that needs it
 
 ## 1.1.0 - 2026-12-25

@@ -27,7 +27,7 @@ Hotends fit only inside a family, whatever the thread or size looks like.
 
 | Family | Printers here |
 |---|---|
-| H2, P2S and X2D | X2D, P2S, H2S, H2C (left side), H2D |
+| H2, P2S and X2D | X2D, P2S, H2S, H2D, H2C (left side) |
 | H2C induction | H2C (right side) |
 | H3 and P3 | P3C, H3C |
 | P1 and X1 | P1S, X1C |
@@ -42,7 +42,9 @@ Use this when the user owns more than one printer, or asks which to buy.
 | Large ABS, ASA, PC or nylon parts | A heated chamber |
 | Small ABS or ASA parts | An enclosed body |
 | Clean flat undersides | Two nozzles or a tool changer |
-| Three or more colours with little waste | A tool changer |
+| Three or more colours with little waste | A tool changer, or the H2C |
+| Different nozzle sizes in one print | A tool changer: P3C or H3C |
+| Many materials with chamber heat | An H3C or H2C |
 | PPS, or filament that needs more than 300 °C | A 350 °C nozzle and a heated chamber |
 | Parts over 256 mm | An A2L for PLA and PETG, an H series printer for the rest |
 | Fibre-filled filament | Hardened hotend and gears as standard |

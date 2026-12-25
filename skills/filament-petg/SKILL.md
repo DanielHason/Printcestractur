@@ -33,6 +33,7 @@ The default for functional parts: tougher and more heat-resistant than PLA, with
 | A2L | Good | Large flat parts can lift: brim, approved adhesive, rounded corners. PETG-CF needs a hardened nozzle |
 | X1C | Ideal | Closed is fine in a cool room. CF and GF run on the stock nozzle |
 | H2S | Ideal | No chamber heat. CF and GF run on the stock nozzle |
+| H2C | Ideal | Good partner for PLA as support interface. CF not on a 0.4 mm high-flow hotend |
 
 ## Starting settings
 

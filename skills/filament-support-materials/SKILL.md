@@ -32,6 +32,7 @@ The right partner material lets supports touch the part with no gap, so undersid
 | A2L | Works | Single nozzle: each interface layer purges twice. Bambu lists supports for PLA and PETG, and PVA |
 | X1C | Works | One nozzle: every interface layer costs two purges. Use it for a few flat undersides |
 | H2S | Works | One nozzle: every interface layer costs two purges |
+| H2C | Ideal | Interface on one side, model on the other: almost no purge |
 
 ## Starting settings
 

@@ -30,6 +30,7 @@ Very stiff, very heat-resistant (deflects at about 205 °C on annealed specimens
 | P2S | Fair | On Bambu's supported list. 0.6 mm nozzle, external spool, small and medium parts |
 | A1 | No | Bambu does not recommend PET or fibre-filled engineering filament here |
 | A1 mini | No | Bambu does not recommend PET or fibre-filled engineering filament here |
+| A2L | No | High-temperature fibre needs an enclosed printer |
 
 ## Starting settings
 

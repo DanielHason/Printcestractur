@@ -30,6 +30,7 @@ The toughest and most wear-resistant everyday engineering plastic. It drinks wat
 | P2S | Fair | Fibre grades run on the stock nozzle, 0.6 mm preferred. Avoid large parts |
 | A1 | No | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
 | A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
+| A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
 
 ## Starting settings
 

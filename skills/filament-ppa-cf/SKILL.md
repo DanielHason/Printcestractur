@@ -28,6 +28,7 @@ The top end of what a 300 °C printer can make: very strong, very stiff, with a 
 | P2S | Marginal | On Bambu's supported list, but at the nozzle limit and without chamber heat. Small parts at most |
 | A1 | No | Needs a hot bed, warm chamber and hardened parts |
 | A1 mini | No | Far outside the bed and chamber limits |
+| A2L | No | Far outside the bed and chamber limits |
 
 ## Starting settings
 

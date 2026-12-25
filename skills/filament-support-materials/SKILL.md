@@ -28,6 +28,7 @@ The right partner material lets supports touch the part with no gap, so undersid
 | P1S | Works | One nozzle: every interface layer costs two purges. Use it for a few flat undersides |
 | P2S | Works | Same single-nozzle purging. PLA and PETG in one job share one airflow mode |
 | A1 | Works | Single nozzle: each interface layer purges twice. Dry PVA from a dry box, not the AMS lite |
+| A1 mini | Works | Single nozzle: each interface layer purges twice. Keep PVA dry and out of the AMS lite |
 
 ## Starting settings
 

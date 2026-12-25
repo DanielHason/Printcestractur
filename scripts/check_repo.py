@@ -71,12 +71,37 @@ for folder in sorted((ROOT / "skills").iterdir()):
     if len(skill.read_text(encoding="utf-8").splitlines()) > 500:
         errors.append(f"{folder.name}: SKILL.md is over 500 lines")
 
-KNOWN = r"`((?:filament|3d)-[a-z0-9-]+|[a-z0-9]+-(?:expert|designer|check|qc|doctor|brain|fit))`"
+KNOWN = r"`((?:filament|3d)-[a-z0-9-]+|[a-z0-9-]+-(?:expert|designer|check|qc|doctor|brain|fit))`"
 for f in files:
     if f.suffix == ".md":
         for name in re.findall(KNOWN, f.read_text(encoding="utf-8")):
             if name not in names:
                 errors.append(f"{f.relative_to(ROOT)}: mentions unknown skill {name}")
+# every printer skill must be connected everywhere a printer matters
+def section(text, start):
+    return text.split(start, 1)[-1].split("\n## ", 1)[0]
+
+
+index = (ROOT / "skills/3d-orchestrator/references/printers.md").read_text(encoding="utf-8")
+setup = (ROOT / "skills/product-designer/references/setup.md").read_text(encoding="utf-8")
+printers = {m[2]: m[1] for m in re.finditer(r"^\| ([^|]+) \| `([a-z0-9-]+-expert)` \|", index, re.M)}
+for name in sorted(n for n in names if n.endswith("-expert") and n != "fusion-expert"):
+    label = printers.get(name)
+    if not label:
+        errors.append(f"printer index has no row for {name}")
+        continue
+    if not (ROOT / "skills" / name / "references/nozzles-and-upgrades.md").exists():
+        errors.append(f"{name}: no nozzles-and-upgrades reference")
+    if f"**{label}:**" not in setup:
+        errors.append(f"setup.md has no questions for the {label}")
+    if f"\n| {label} |" not in (ROOT / "README.md").read_text(encoding="utf-8"):
+        errors.append(f"README printer table has no row for the {label}")
+    if not re.search(rf"\b{re.escape(label)}\b", section(index, "## Hotend families")):
+        errors.append(f"printer index: {label} is in no hotend family")
+    for f in sorted((ROOT / "skills").glob("filament-*/SKILL.md")):
+        fit = section(f.read_text(encoding="utf-8"), "## Printer fit")
+        if not re.search(rf"^\| {re.escape(label)}(?: main nozzle| left nozzle)? \|", fit, re.M):
+            errors.append(f"{f.parent.name}: no Printer fit row for the {label}")
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 errors += [f"README.md does not mention {n}" for n in sorted(names) if n not in readme]
 for name in ("plugin.json", "marketplace.json"):

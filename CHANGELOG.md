@@ -2,6 +2,10 @@
 
 This project uses [semantic versioning](https://semver.org).
 
+## Unreleased
+
+- Printer index for the orchestrator, and a check that every printer is connected to every skill that needs it
+
 ## 1.1.0 - 2026-12-25
 
 - New printer guides: Bambu Lab P1S and P2S, with slicing, airflow, maintenance and known issues

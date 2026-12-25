@@ -1,0 +1,40 @@
+# Printer index
+
+Use this page to load the right printer skill, and to compare printers. It holds only what is needed to route a job. Limits, settings and options live in each printer skill, and material ratings live in the filament skills.
+
+## Find the skill
+
+| Printer | Skill | Body | Nozzles | Bed size for the mesh script (`--bed`) |
+|---|---|---|---|---|
+| X2D | `x2d-expert` | Enclosed, 65 °C heated chamber | 2, main and auxiliary | 256 256 260; both nozzles 235.5 256 256 |
+| P3C | `p3c-expert` | Enclosed, no heater | 5–7 tools | 256 256 260 |
+| P2S | `p2s-expert` | Enclosed, no heater | 1 | 256 256 256 |
+| P1S | `p1s-expert` | Enclosed, no heater | 1 | 256 256 250, minus a front-left corner |
+
+If the printer is not listed, say that there is no skill for it. Take its limits from the maker's page, label them "official" with the link, and use the closest printer in the table only for general advice.
+
+## Hotend families
+
+Hotends fit only inside a family, whatever the thread or size looks like.
+
+| Family | Printers here |
+|---|---|
+| H2, P2S and X2D | X2D, P2S |
+| H3 and P3 | P3C |
+| P1 and X1 | P1S |
+
+## Match the job to the printer
+
+Use this when the user owns more than one printer, or asks which to buy.
+
+| The job needs | Look for |
+|---|---|
+| Large ABS, ASA, PC or nylon parts | A heated chamber |
+| Small ABS or ASA parts | An enclosed body |
+| Clean flat undersides | Two nozzles or a tool changer |
+| Three or more colours with little waste | A tool changer |
+| Fibre-filled filament | Hardened hotend and gears as standard |
+| Soft TPU | A short, direct feed path |
+| PLA and PETG only | Any of them |
+
+Name the reason with the recommendation. Never tell the user to buy a printer when a split part or another filament solves the problem.

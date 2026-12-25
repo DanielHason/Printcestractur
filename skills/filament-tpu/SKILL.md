@@ -30,6 +30,7 @@ Rubber-like, almost unbreakable and excellent at layer bonding. Moisture and fee
 | P2S | Good | External spool that bypasses the buffer. Only "TPU for AMS" may use the AMS |
 | A1 | Good | 90A–95A from the external spool. 85A is listed as not compatible |
 | A1 mini | Good | 95A from the external spool, slowly |
+| A2L | Good | External spool. Dry 90A printed well in an independent test |
 
 ## Starting settings
 

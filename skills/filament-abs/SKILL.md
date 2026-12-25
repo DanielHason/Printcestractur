@@ -30,6 +30,7 @@ Tough, heat-resistant and easy to finish. It shrinks as it cools, so it needs a 
 | P2S | Good | As the P1S, with a 110 °C bed and better heat keeping. Large flat parts can still lift |
 | A1 | Not recommended | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
 | A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
+| A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
 
 ## Starting settings
 

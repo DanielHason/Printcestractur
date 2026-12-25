@@ -29,6 +29,7 @@ The right partner material lets supports touch the part with no gap, so undersid
 | P2S | Works | Same single-nozzle purging. PLA and PETG in one job share one airflow mode |
 | A1 | Works | Single nozzle: each interface layer purges twice. Dry PVA from a dry box, not the AMS lite |
 | A1 mini | Works | Single nozzle: each interface layer purges twice. Keep PVA dry and out of the AMS lite |
+| A2L | Works | Single nozzle: each interface layer purges twice. Bambu lists supports for PLA and PETG, and PVA |
 
 ## Starting settings
 

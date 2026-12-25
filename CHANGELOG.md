@@ -6,6 +6,7 @@ This project uses [semantic versioning](https://semver.org).
 
 - New printer guide: Bambu Lab A1
 - New printer guide: Bambu Lab A1 mini
+- New printer guide: Bambu Lab A2L
 - Printer index for the orchestrator, and a check that every printer is connected to every skill that needs it
 
 ## 1.1.0 - 2026-12-25

@@ -31,6 +31,7 @@ The easiest filament to print and the stiffest of the common ones, but it soften
 | A1 | Ideal | Open air keeps it cool. Bambu PLA-CF needs a hardened nozzle, nothing else |
 | A1 mini | Ideal | The best match. Bambu PLA-CF needs a hardened nozzle |
 | A2L | Ideal | Safest choice for very large parts. PLA-CF needs a hardened nozzle |
+| X1C | Ideal | Remove the lid or open the door; a warm chamber causes clogs. CF, glow and metal grades run on the stock nozzle |
 
 ## Starting settings
 

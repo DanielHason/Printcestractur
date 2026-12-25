@@ -31,6 +31,7 @@ The default for functional parts: tougher and more heat-resistant than PLA, with
 | A1 | Ideal | Keep out of draughts; slower than PLA. Dry it, since AMS lite is open |
 | A1 mini | Good | Bed at 70–80 °C; clean plate and a brim in a cold room |
 | A2L | Good | Large flat parts can lift: brim, approved adhesive, rounded corners. PETG-CF needs a hardened nozzle |
+| X1C | Ideal | Closed is fine in a cool room. CF and GF run on the stock nozzle |
 
 ## Starting settings
 

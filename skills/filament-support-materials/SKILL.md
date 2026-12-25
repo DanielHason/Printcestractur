@@ -30,6 +30,7 @@ The right partner material lets supports touch the part with no gap, so undersid
 | A1 | Works | Single nozzle: each interface layer purges twice. Dry PVA from a dry box, not the AMS lite |
 | A1 mini | Works | Single nozzle: each interface layer purges twice. Keep PVA dry and out of the AMS lite |
 | A2L | Works | Single nozzle: each interface layer purges twice. Bambu lists supports for PLA and PETG, and PVA |
+| X1C | Works | One nozzle: every interface layer costs two purges. Use it for a few flat undersides |
 
 ## Starting settings
 

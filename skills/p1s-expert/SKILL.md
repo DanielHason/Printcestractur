@@ -55,7 +55,7 @@ Material ratings are in the "Printer fit" table of each filament skill.
 
 ## AMS
 
-- Up to four units and 16 colours. The AMS 2 Pro and AMS HT also work, from printer firmware 01.08.00.00.
+- Up to four units and 16 colours. The AMS 2 Pro and AMS HT also work, from printer firmware 01.08.00.00. Two or more units need the AMS Hub.
 - Ordinary TPU goes on the external spool. Only "TPU for AMS" may use the AMS.
 - Keep other brands' fibre-filled filament out of the AMS. Bambu's own PLA-CF, PETG-CF and PAHT-CF are the listed exceptions.
 - One nozzle means every colour change purges plastic. See the slicing reference for ways to cut the waste.

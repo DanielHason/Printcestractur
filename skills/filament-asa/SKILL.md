@@ -31,6 +31,7 @@ ABS that survives sunlight, with a little more heat resistance. The right choice
 | A1 | Not recommended | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
 | A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
 | A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
+| X1C | Good | As ABS: closed and soaked. Large flat parts can still lift |
 
 ## Starting settings
 

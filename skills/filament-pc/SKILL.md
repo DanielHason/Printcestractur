@@ -31,6 +31,7 @@ Very strong and impact-resistant, with a deflection temperature of about 112–1
 | A1 | No | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
 | A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
 | A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
+| X1C | Fair | Bambu rates it "ideal", but without chamber heat keep parts small to medium |
 
 ## Starting settings
 

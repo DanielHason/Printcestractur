@@ -25,6 +25,8 @@ The right partner material lets supports touch the part with no gap, so undersid
 | X2D main nozzle | Works | Better kept for the model |
 | X2D auxiliary nozzle | Ideal | This is the main purpose of the second nozzle |
 | P3C | Ideal | Give the interface its own tool: almost no purge |
+| P1S | Works | One nozzle: every interface layer costs two purges. Use it for a few flat undersides |
+| P2S | Works | Same single-nozzle purging. PLA and PETG in one job share one airflow mode |
 
 ## Starting settings
 
@@ -88,6 +90,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu support guide](https://wiki.bambulab.com/en/software/bambu-studio/support)
 - [Support pairings](https://bambuhub.net/articles/bambu-studio-supports)

@@ -26,6 +26,8 @@ Tough, heat-resistant and easy to finish. It shrinks as it cools, so it needs a 
 | X2D main nozzle | Ideal | Heat the chamber to 60–65 °C and let it soak 10–15 min before large parts |
 | X2D auxiliary nozzle | Support pairings only | Useful as support for nylon and PET-CF |
 | P3C | Fair | Enclosed but not heated: fine for small and medium parts. Preheat with the bed, add a brim and avoid large flat parts |
+| P1S | Good | Small and medium parts. Closed, 100 °C bed, 15–20 min soak, auxiliary fan off. GF and CF need hardened parts |
+| P2S | Good | As the P1S, with a 110 °C bed and better heat keeping. Large flat parts can still lift |
 
 ## Starting settings
 
@@ -91,6 +93,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu ABS/ASA/PC guide](https://wiki.bambulab.com/en/filament/abs_asa_pc)

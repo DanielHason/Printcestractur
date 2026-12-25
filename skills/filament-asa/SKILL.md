@@ -26,6 +26,8 @@ ABS that survives sunlight, with a little more heat resistance. The right choice
 | X2D main nozzle | Ideal | Heat the chamber to 60–65 °C and soak before large parts |
 | X2D auxiliary nozzle | Support pairings only | ASA-CF is listed as "print with caution" |
 | P3C | Fair | No chamber heat: keep parts small to medium, use a brim, preheat with the bed |
+| P1S | Good | As ABS: closed, soaked, small and medium parts. CF needs hardened parts |
+| P2S | Good | Heating mode, bed 90–100 °C. Large flat parts can still lift |
 
 ## Starting settings
 
@@ -90,6 +92,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu ABS/ASA/PC guide](https://wiki.bambulab.com/en/filament/abs_asa_pc)

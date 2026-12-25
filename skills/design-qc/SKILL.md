@@ -18,7 +18,7 @@ You are the last person to look before plastic and hours are spent. Review as so
 
 1. Mesh check on every final file. The script needs numpy and scipy:
    `python3 scripts/mesh_check.py <folder> --bed 256 256 260`
-   For another limit, such as a two-nozzle X2D print, take the bed size from the printer skill.
+   For another printer, or a two-nozzle X2D print, take the bed size from the printer skill. For a nozzle other than 0.4 mm, set `--min-wall` from the `product-designer` setup reference.
 2. Work through [references/checklist.md](references/checklist.md).
 3. Get numbers from the owners: clearances from `measure-and-fit`, loads from `strength-check`, printer limits from the printer skill, material limits from the filament skill.
 4. Recall past lessons with `second-brain`, and check that none is being repeated.

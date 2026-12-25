@@ -28,6 +28,7 @@ The default for functional parts: tougher and more heat-resistant than PLA, with
 | P3C | Ideal | Matte PETG supports came off cleanly in independent testing |
 | P1S | Ideal | Closed is fine in a cool room. CF and GF need the hardened hotend and gears |
 | P2S | Good to ideal | Runs in heating mode, which can weaken overhangs; the P2S skill has the fixes |
+| A1 | Ideal | Keep out of draughts; slower than PLA. Dry it, since AMS lite is open |
 
 ## Starting settings
 

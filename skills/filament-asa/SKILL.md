@@ -28,6 +28,7 @@ ABS that survives sunlight, with a little more heat resistance. The right choice
 | P3C | Fair | No chamber heat: keep parts small to medium, use a brim, preheat with the bed |
 | P1S | Good | As ABS: closed, soaked, small and medium parts. CF needs hardened parts |
 | P2S | Good | Heating mode, bed 90–100 °C. Large flat parts can still lift |
+| A1 | Not recommended | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
 
 ## Starting settings
 

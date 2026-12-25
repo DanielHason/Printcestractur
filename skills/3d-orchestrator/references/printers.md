@@ -10,6 +10,7 @@ Use this page to load the right printer skill, and to compare printers. It holds
 | P3C | `p3c-expert` | Enclosed, no heater | 5–7 tools | 256 256 260 |
 | P2S | `p2s-expert` | Enclosed, no heater | 1 | 256 256 256 |
 | P1S | `p1s-expert` | Enclosed, no heater | 1 | 256 256 250, minus a front-left corner |
+| A1 | `a1-expert` | Open, moving bed | 1 | 256 256 256 |
 
 If the printer is not listed, say that there is no skill for it. Take its limits from the maker's page, label them "official" with the link, and use the closest printer in the table only for general advice.
 
@@ -22,6 +23,7 @@ Hotends fit only inside a family, whatever the thread or size looks like.
 | H2, P2S and X2D | X2D, P2S |
 | H3 and P3 | P3C |
 | P1 and X1 | P1S |
+| A series | A1 |
 
 ## Match the job to the printer
 
@@ -35,6 +37,7 @@ Use this when the user owns more than one printer, or asks which to buy.
 | Three or more colours with little waste | A tool changer |
 | Fibre-filled filament | Hardened hotend and gears as standard |
 | Soft TPU | A short, direct feed path |
+| Tall, thin parts | A printer whose bed does not move front to back |
 | PLA and PETG only | Any of them |
 
 Name the reason with the recommendation. Never tell the user to buy a printer when a split part or another filament solves the problem.

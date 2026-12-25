@@ -34,6 +34,7 @@ The right partner material lets supports touch the part with no gap, so undersid
 | H2S | Works | One nozzle: every interface layer costs two purges |
 | H2C | Ideal | Interface on one side, model on the other: almost no purge |
 | H2D | Ideal | One nozzle for the interface: almost no purge |
+| H3C | Ideal | A tool of its own for the interface. PVA and BVOH must stay dry: use a drying slot |
 
 ## Starting settings
 

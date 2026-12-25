@@ -35,6 +35,7 @@ The easiest filament to print and the stiffest of the common ones, but it soften
 | H2S | Ideal | Cooling mode, door shut. More printer than PLA needs |
 | H2C | Ideal | Up to seven colours without nozzle purging. Cooling mode, door shut |
 | H2D | Ideal | Cooling mode, door shut. Two colours without purge |
+| H3C | Ideal | Eight or nine colours with very little purge. No chamber heat, let warm air out |
 
 ## Starting settings
 

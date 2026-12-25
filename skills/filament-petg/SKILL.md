@@ -35,6 +35,7 @@ The default for functional parts: tougher and more heat-resistant than PLA, with
 | H2S | Ideal | No chamber heat. CF and GF run on the stock nozzle |
 | H2C | Ideal | Good partner for PLA as support interface. CF not on a 0.4 mm high-flow hotend |
 | H2D | Ideal | No chamber heat. Works as support interface under PLA, and the reverse |
+| H3C | Ideal | One tool each for PETG and PLA gives clean supports |
 
 ## Starting settings
 

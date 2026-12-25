@@ -35,6 +35,7 @@ The toughest and most wear-resistant everyday engineering plastic. It drinks wat
 | H2S | Ideal | 60 °C chamber. Fibre grades with a 0.6 mm nozzle; feed CF from a dry box |
 | H2C | Ideal | 60 °C chamber. Bambu keeps CF nylon out of every AMS: external dry feed |
 | H2D | Ideal | 60 °C chamber. ABS or ASA support from the other nozzle. External dry feed for CF nylon |
+| H3C | Ideal | 60 °C chamber. Unfilled through the AMS 3H once dry, fibre grades from an external spool |
 
 ## Starting settings
 

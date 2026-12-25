@@ -1,4 +1,4 @@
-# P1S upkeep, upgrades and faults
+# P1S upkeep and faults
 
 ## Maintenance
 
@@ -14,12 +14,9 @@
 
 This differs from the P2S and X2D, which have steel rods that do need oil. Do not mix up the instructions.
 
-## Upgrades worth their price
+## Fitting parts from other printers
 
-1. Hardened hotend and extruder gears, if filled filament is planned
-2. A second plate: smooth PEI for glossy undersides
-3. A dry box or AMS 2 Pro, if PETG, TPU or nylon is common
-4. A lid riser that lets PLA print without removing the glass
+Hotends, gears and other upgrades: [nozzles-and-upgrades.md](nozzles-and-upgrades.md).
 
 Riser and lid accessories: the P1S uses the same top glass as the X1C, not the one from the P2S or X2D. Check with `measure-and-fit` before reusing a design.
 

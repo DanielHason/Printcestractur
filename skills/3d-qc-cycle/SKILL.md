@@ -5,7 +5,7 @@ description: Runs QC on an existing 3D design, fixes what it finds, re-checks an
 
 # QC cycle
 
-1. **Recall** past reports and lessons for this project with `second-brain`.
+1. **Recall** past reports, lessons and the printer setup with `second-brain`. Confirm the nozzle and printer the files are meant for.
 2. **Check** with `design-qc`, plus `strength-check` for loaded parts that have no result yet.
 3. **Show** the report. Fix critical and major findings that have one clear answer. Ask about any fix that changes looks, cost, material or function.
 4. **Revise** in Fusion with `fusion-expert`, or in the slicer settings. Keep the previous version.

@@ -49,6 +49,8 @@ Do not run it on the stock parts. Fit **both** a hardened steel hotend and the h
 
 The hotend is one piece, so changing size means changing the whole hotend with tools. Plan prints to avoid swapping often.
 
+Every nozzle and upgrade option, with what fits and what it changes: [references/nozzles-and-upgrades.md](references/nozzles-and-upgrades.md). Read it whenever nozzle size, high flow, fibre or accessories come up.
+
 Material ratings are in the "Printer fit" table of each filament skill.
 
 ## AMS
@@ -61,7 +63,7 @@ Material ratings are in the "Printer fit" table of each filament skill.
 ## Slice, maintain, repair
 
 - Settings and single-nozzle supports: [references/slicing.md](references/slicing.md)
-- Maintenance, upgrades and faults: [references/upkeep.md](references/upkeep.md)
+- Maintenance and faults: [references/upkeep.md](references/upkeep.md)
 
 ## Keep it or replace it?
 

@@ -26,9 +26,11 @@ This skill rests on published specifications and early reviews, not long-term ow
 
 1. List the materials, then the colours. Give each its own tool while tools last.
 2. Reserve one tool for support interface. This gives the best finish for the least effort.
-3. Mix nozzle sizes on purpose: 0.4 for visible walls, 0.6 or 0.8 for infill and thick parts. Confirm that the slicer offers it for the profile in use.
+3. Mix nozzle sizes on purpose: 0.4 for visible walls, 0.6 or 0.8 for infill and thick parts. Bambu supports this in one print. Only 0.4 mm is included, so ask what is on each tool.
 4. Colours beyond the tool count can come from an external AMS feeding tool 1. That tool purges between colours, so put the rarest colours there.
 5. Set up a favourite tool layout and keep it. Reviewers found swapping tools by hand awkward.
+
+Every nozzle, tool and upgrade option, with what fits and what it changes: [references/nozzles-and-upgrades.md](references/nozzles-and-upgrades.md). Read it whenever nozzle size, high flow, TPU tools or accessories come up.
 
 Combine only materials that bond, or lock them together mechanically with dovetails and undercuts. PLA and PETG do not bond, which is why they work as each other's support.
 

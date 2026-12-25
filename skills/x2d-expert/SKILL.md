@@ -15,7 +15,7 @@ An enclosed CoreXY printer with an actively heated chamber and two nozzles that 
 | Auxiliary (right) nozzle, or both | 235.5 × 256 × 256 mm |
 | Reach only the main nozzle has | The leftmost 20.5 mm |
 | Nozzle / bed / chamber | 300 / 120 / 65 °C |
-| Nozzle sizes | 0.2, 0.4 (included), 0.6, 0.8 mm |
+| Nozzle sizes | 0.2, 0.4 (included), 0.6, 0.8 mm; same size on both sides |
 | Auxiliary nozzle speed | 200 mm/s and 1,000 mm/s² at most |
 | Printer size | 392 × 406 × 478 mm, without AMS |
 
@@ -28,7 +28,7 @@ Keep designs to 246 × 246 × 250 mm where possible: that leaves room for a brim
 - "Print with caution" on the auxiliary: PLA Silk, PETG-CF, ASA-CF, PA6-CF and TPU for AMS. Standard TPU does not work there.
 - Using the auxiliary nozzle at all costs 4 mm of height and 20.5 mm of width. Check this before promising a full-size part with clean supports.
 
-Per-material ratings are in each filament skill.
+Per-material ratings are in each filament skill. Every nozzle and upgrade option, with what fits and what it changes: [references/nozzles-and-upgrades.md](references/nozzles-and-upgrades.md). Read it whenever nozzle size, high flow, fibre or accessories come up.
 
 ## Chamber
 

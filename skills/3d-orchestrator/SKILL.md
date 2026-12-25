@@ -41,7 +41,10 @@ Keep one short card for the job and update it at each step. It stops details fro
 ```
 Project / version:
 Goal and must-haves:
-Printer, nozzle, material:
+Printer and upgrades:
+Nozzles fitted / owned (size, material, flow; each side or tool):
+Material, AMS, drying:
+Setup confirmed or assumed:
 Sizes: value | source (measured / official / estimated)
 Decisions made and why:
 Open risks:
@@ -51,7 +54,7 @@ Next step:
 
 ## Gates
 
-1. **Before modelling:** the brief is clear, past lessons are recalled, and every critical size is marked with its source.
+1. **Before modelling:** the brief is clear, the printer setup is confirmed or marked as assumed, past lessons are recalled, and every critical size is marked with its source.
 2. **Before a big print:** any critical size still marked "estimated" is proven with a small test print, or made adjustable.
 3. **Before sending files to the printer:** `design-qc` returns PASS. No exceptions for "small" changes: small late changes cause many failed prints. If the user chooses to print anyway, say plainly which check is open.
 

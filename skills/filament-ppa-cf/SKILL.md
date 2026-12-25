@@ -1,11 +1,11 @@
 ---
 name: filament-ppa-cf
-description: PPA-CF and PPA-GF, the high-temperature nylon family. Use whenever someone picks, buys, prints or troubleshoots PPA, asks whether an X2D, P3C, P2S or P1S can print it, or needs the strongest and most heat-resistant part these printers can make.
+description: PPA-CF and PPA-GF, the high-temperature nylon family. Use whenever someone picks, buys, prints or troubleshoots PPA, asks which printer can print it, mentions PPS or PPS-CF, or needs the strongest and most heat-resistant part these printers can make.
 ---
 
 # PPA-CF
 
-The top end of what a 300 °C printer can make: very strong, very stiff, with a deflection temperature of about 227 °C. Expensive and unforgiving.
+The top end of what a 300 °C printer can make, and a good fit for the 350 °C printers: very strong, very stiff, with a deflection temperature of about 227 °C. Expensive and unforgiving.
 
 ## Choose it for
 
@@ -26,6 +26,14 @@ The top end of what a 300 °C printer can make: very strong, very stiff, with a 
 | P3C | Marginal | External spool only and no chamber heat. Small parts at most |
 | P1S | No | Bed stops at 100 °C, no chamber heat, and stock parts are not hardened |
 | P2S | Marginal | On Bambu's supported list, but at the nozzle limit and without chamber heat. Small parts at most |
+| A1 | No | Needs a hot bed, warm chamber and hardened parts |
+| A1 mini | No | Far outside the bed and chamber limits |
+| A2L | No | Far outside the bed and chamber limits |
+| X1C | Marginal | At the nozzle limit and without chamber heat. Small parts at most |
+| H2S | Good | Nozzle and chamber suit it. 0.6 mm, glue, external dry feed |
+| H2C | Good | **Left hotend only**, also for PPS-CF. 0.6 mm, glue, external dry feed |
+| H2D | Good | **Left nozzle**, also for PPS-CF. 0.6 mm, glue, external dry feed |
+| H3C | Good | **External spool only**: it breaks in the AMS 3H. 0.6 mm, glue, 60 °C chamber |
 
 ## Starting settings
 
@@ -33,8 +41,8 @@ Start from the matching Bambu Studio preset and change one thing at a time. If t
 
 | Setting | Value |
 |---|---|
-| Nozzle | 290–300 °C (the printer's maximum) |
-| Bed | 100–120 °C on the X2D, 110 maximum on the P3C; glue |
+| Nozzle | 290–310 °C; 300 °C is the limit on most printers here |
+| Bed | 100–120 °C within the limit of the printer; glue |
 | Drying | At least 80 °C for 12 h; follow the data sheet, which may ask for more |
 | Max flow | 8 mm³/s or lower |
 | Nozzle material | Hardened steel, 0.6 mm |
@@ -45,7 +53,17 @@ Start from the matching Bambu Studio preset and change one thing at a time. If t
 |---|---|
 | PPA-CF | Stiffest and strongest |
 | PPA-GF | Tougher, slightly less stiff |
-| PPS-CF is different | It needs 310–340 °C, so none of these printers can run it |
+| PPS-CF is different | A separate material that needs a 310–340 °C nozzle. See "PPS-CF" below |
+
+## PPS-CF
+
+The step above PPA: about 264 °C heat deflection, very low water uptake, strong chemical resistance. Expensive.
+
+- **Printers:** only those with a 350 °C nozzle and a heated chamber. Bambu's fibre guide lists the X1E, H2S, H2D and H2C, and the H3C's specification lists PPS-CF too. Printers that stop at 300 °C cannot run it.
+- Nozzle 310–340 °C, 0.6 mm hardened preferred; bed 100–120 °C with glue; speed under 100 mm/s.
+- Bambu asks for a chamber of 60–90 °C. The H2 series and H3C reach 65, the low end, so expect less strength across layers.
+- Dry at 100–140 °C for 8–12 h. No AMS gets that hot: use an oven made for drying, never a kitchen oven that is also used for food.
+- Bambu's fibre guide says no AMS can feed it. The newer AMS 3H lists it, but the H3C guide still advises an external spool for fibre. Use a sealed dry box and an external feed.
 
 ## Design rules
 
@@ -80,7 +98,9 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- [H3C specification](https://bambulab.com/en/h3c/specs)
+- [Bambu fibre guide: PET-CF, PPA-CF, PPS-CF](https://wiki.bambulab.com/en/filament/petcf_ppacf), [PPS-CF data](https://www.print3dindex.com/materials/bambu-lab-pps-cf), [Bambu PPS-CF data sheet](https://wiki.bambulab.com/filament-acc/absgf-pa6gf/26f4f40359484040a8660c9150a90fc0.pdf)
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [X2D specs and materials](https://printerpick.cc/printers/bambu-lab-x2d)

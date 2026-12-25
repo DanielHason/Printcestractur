@@ -35,6 +35,7 @@ Ask for only what is missing: photo of the fault and of the first layer, printer
 | Rough underside | Support gap; interface layers; partner material; bridge direction |
 | Rough overhang | Orientation; more cooling; slower overhangs |
 | Ringing | Input-shaping calibration; slower outer wall; solid table |
+| Began after a Bambu Studio update, or only one slicer version does it | The "Problems that an update fixes" table in the `bambu-studio` reference of `x2d-expert` |
 | Elephant foot | Bed temperature; first-layer squash; compensation |
 | Clog | Heat creep with a closed lid on PLA; debris; worn nozzle; wrong temperature |
 | Too tight or loose | Flow calibration; then change the clearance in CAD with `measure-and-fit` |

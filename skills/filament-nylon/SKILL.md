@@ -28,6 +28,14 @@ The toughest and most wear-resistant everyday engineering plastic. It drinks wat
 | P3C | Fair | Unfilled easy-print nylon worked in independent testing with glue. Load fibre grades from an external spool; avoid large parts |
 | P1S | Limited | Bambu rates it "capable". Small parts and dry filament; fibre grades need the hardened hotend and gears |
 | P2S | Fair | Fibre grades run on the stock nozzle, 0.6 mm preferred. Avoid large parts |
+| A1 | No | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
+| A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
+| A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
+| X1C | Fair | Fibre grades run on the stock nozzle, 0.6 mm preferred. Small to medium parts, dry filament |
+| H2S | Ideal | 60 °C chamber. Fibre grades with a 0.6 mm nozzle; feed CF from a dry box |
+| H2C | Ideal | 60 °C chamber. Bambu keeps CF nylon out of every AMS: external dry feed |
+| H2D | Ideal | 60 °C chamber. ABS or ASA support from the other nozzle. External dry feed for CF nylon |
+| H3C | Ideal | 60 °C chamber. Unfilled through the AMS 3H once dry, fibre grades from an external spool |
 
 ## Starting settings
 
@@ -94,7 +102,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu support guide](https://wiki.bambulab.com/en/software/bambu-studio/support)

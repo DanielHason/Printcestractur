@@ -17,7 +17,7 @@ Thank you for helping. Small, sourced corrections are the most useful contributi
 
 **Add a brand:** add its folder name to `BRANDS` in `scripts/build_catalogs.py`, rebuild, and link the new files in each affected `SKILL.md`.
 
-**Add a printer:** copy the shape of `skills/x2d-expert`, add a row to every filament skill's "Printer fit" table, and list it in `3d-orchestrator` and the README.
+**Add a printer:** copy the shape of `skills/p1s-expert`, with a `nozzles-and-upgrades` reference. Then add it to every filament skill's "Printer fit" table, the printer index in `skills/3d-orchestrator/references/printers.md`, the setup questions in `skills/product-designer/references/setup.md`, and the README. `check_repo.py` fails if one of these is missing.
 
 **Add a filament type:** copy the shape of `skills/filament-petg`, add it to `SKILLS` in `scripts/build_catalogs.py`, and list it in `3d-orchestrator` and the README.
 

@@ -2,6 +2,8 @@
 
 Values are for a 0.4 mm nozzle. Start from Bambu Studio's own preset for the printer and filament, then change only what the goal needs.
 
+Which Bambu Studio version has which feature, and which problems an update fixes, for **every** printer: [bambu-studio.md](bambu-studio.md).
+
 ## By goal
 
 | Setting | Looks | Everyday | Strong | Fast draft |
@@ -22,8 +24,8 @@ Values are for a 0.4 mm nozzle. Start from Bambu Studio's own preset for the pri
 - **Seams:** aligned or painted onto a corner. Scarf seams help on round parts.
 - **Curved tops:** variable layer height instead of a thin layer everywhere.
 - **Small text and thin walls:** Arachne wall generator. For accurate parts, Classic is steadier.
-- **Dimensions:** calibrate flow and pressure per filament, then use X-Y hole and contour compensation. Do not scale the model.
-- **Elephant foot:** 0.15 mm compensation, plus the CAD chamfer.
+- **Dimensions:** calibrate flow and pressure per filament, then use X-Y hole and contour compensation, or auto circle compensation for round holes, never both. Do not scale the model.
+- **Elephant foot:** 0.15 mm compensation; the A1 and A1 mini start lower, plus the CAD chamfer.
 - **Wall order:** inner, outer, inner gives accurate outsides; inner then outer handles overhangs best.
 
 ## Supports with the second nozzle

@@ -2,7 +2,7 @@
 
 A team of 3D-printing specialists for Claude. Describe what you want to make, and they take it from idea to checked, print-ready files: design, Autodesk Fusion modelling, filament choice, printer settings, strength checks and strict quality control before anything reaches the printer.
 
-Built for the **Bambu Lab X2D**, **P2S**, **P1S** and **P3C**. Most of the design, filament and QC knowledge applies to other printers too.
+Built for [Bambu Lab printers](#printers). Most of the design, filament and QC knowledge applies to other brands too.
 
 ## Install
 
@@ -48,11 +48,19 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 │   ├── filament-pet-cf
 │   ├── filament-ppa-cf
 │   └── filament-support-materials
-├── Printers
-│   ├── x2d-expert            two nozzles, heated chamber
-│   ├── p2s-expert            automatic airflow, fibre-ready
-│   ├── p1s-expert            the budget enclosed printer
-│   └── p3c-expert            tool changer, many colours, TPU
+├── Printers                  limits, slicing, nozzles, upgrades, upkeep
+│   ├── x2d-expert
+│   ├── p3c-expert
+│   ├── p2s-expert
+│   ├── p1s-expert
+│   ├── a1-expert
+│   ├── a1-mini-expert
+│   ├── a2l-expert
+│   ├── x1c-expert
+│   ├── h2s-expert
+│   ├── h2c-expert
+│   ├── h2d-expert
+│   └── h3c-expert
 ├── Quality
 │   ├── design-qc             pass or fail before every print
 │   └── print-doctor          finds out why a print failed
@@ -60,6 +68,25 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 ```
 
 Every skill also works on its own. For example, ask "which PETG suits a drawer, and what is the black SKU?"
+
+## Printers
+
+| Printer | In short |
+|---|---|
+| X2D | Two nozzles and a heated chamber |
+| P3C | Tool changer: many colours, soft TPU |
+| P2S | Automatic airflow, ready for fibre |
+| P1S | The lower-cost enclosed printer |
+| A1 | Open, easy, 256 mm: PLA, PETG and TPU |
+| A1 mini | Compact and open, 180 mm: PLA and small parts |
+| A2L | Large and open, 330 × 320 × 325 mm: big PLA and PETG parts |
+| X1C | Enclosed and fibre-ready. Out of production, supported into 2031 |
+| H2S | Large, one hot nozzle, heated chamber: big engineering parts |
+| H2C | Swaps up to seven hotends: many materials, little waste, engineering heat |
+| H2D | Large, two equal nozzles, heated chamber: two-material and engineering parts |
+| H3C | Large nine-tool changer with a heated chamber: many materials, mixed nozzle sizes, soft TPU |
+
+One shared page covers Bambu Studio by version for all of them. Each guide covers limits, slicing, nozzles, upgrades, maintenance and known issues.
 
 ## What makes it careful
 
@@ -76,7 +103,7 @@ Lessons, measurements and project notes live in a folder on your computer. This 
 
 - Fusion modelling needs Autodesk Fusion with its connector enabled in Claude. Without it, Claude can still plan, advise and check exported files.
 - The check scripts need Python 3 with numpy and scipy. Claude runs them for you where it can.
-- P3C advice is based on published specifications and early reviews, because the printer is new.
+- P3C, H3C and A2L advice is based on published specifications and early reviews, because these printers are new.
 - Settings are starting points. Confirm colours, SKUs and stock on the maker's store before you buy.
 - Do not use printed parts where failure could hurt someone without proper engineering and testing.
 

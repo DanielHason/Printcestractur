@@ -28,6 +28,14 @@ The easiest filament to print and the stiffest of the common ones, but it soften
 | P3C | Ideal | The printer's home ground: many colours with very little purge |
 | P1S | Ideal | Remove the lid or open the door; a warm chamber causes clogs. CF, glow and metal grades need hardened parts |
 | P2S | Ideal | Cooling mode, door shut below 30 °C room temperature. CF works on the stock nozzle |
+| A1 | Ideal | Open air keeps it cool. Bambu PLA-CF needs a hardened nozzle, nothing else |
+| A1 mini | Ideal | The best match. Bambu PLA-CF needs a hardened nozzle |
+| A2L | Ideal | Safest choice for very large parts. PLA-CF needs a hardened nozzle |
+| X1C | Ideal | Remove the lid or open the door; a warm chamber causes clogs. CF, glow and metal grades run on the stock nozzle |
+| H2S | Ideal | Cooling mode, door shut. More printer than PLA needs |
+| H2C | Ideal | Up to seven colours without nozzle purging. Cooling mode, door shut |
+| H2D | Ideal | Cooling mode, door shut. Two colours without purge |
+| H3C | Ideal | Eight or nine colours with very little purge. No chamber heat, let warm air out |
 
 ## Starting settings
 
@@ -97,7 +105,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [X2D filament compatibility](https://filamentpicks.com/bambu-x2d-filament-compatibility/)

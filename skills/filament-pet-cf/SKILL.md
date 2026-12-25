@@ -28,6 +28,14 @@ Very stiff, very heat-resistant (deflects at about 205 °C on annealed specimens
 | P3C | Fair | External spool recommended. Small and medium parts |
 | P1S | Not on stock parts | Only with the hardened hotend and gears; 0.6 mm, external spool |
 | P2S | Fair | On Bambu's supported list. 0.6 mm nozzle, external spool, small and medium parts |
+| A1 | Not recommended | Bambu's printer specification excludes it, although its fibre guide allows PET-CF on any printer. Small parts only, 0.6 mm hardened, glue |
+| A1 mini | Not recommended | Bambu's printer specification excludes it, although its fibre guide allows PET-CF on any printer. Small parts only, 0.6 mm hardened, glue |
+| A2L | Not recommended | Bambu's printer specification excludes it, although its fibre guide allows PET-CF on any printer. Small parts only, 0.6 mm hardened, glue |
+| X1C | Fair | 0.6 mm nozzle, external spool, small and medium parts |
+| H2S | Ideal | 0.6 mm nozzle, glue, external dry feed |
+| H2C | Good | **Left hotend only**, 0.6 mm preferred, external dry feed |
+| H2D | Ideal | **Left nozzle**, 0.6 mm, about 50 °C chamber, external dry feed |
+| H3C | Good | External spool, 0.6 mm preferred |
 
 ## Starting settings
 
@@ -87,7 +95,8 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- [Bambu fibre guide](https://wiki.bambulab.com/en/filament/petcf_ppacf)
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu support guide](https://wiki.bambulab.com/en/software/bambu-studio/support)

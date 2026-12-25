@@ -11,7 +11,7 @@ What each nozzle size means for the design is in the `product-designer` setup re
 | High flow | 0.4, 0.6, 0.8 mm | Hardened steel | No 0.2 mm version |
 | Tungsten carbide | 0.4, 0.6, 0.8 mm, standard and high flow | Tungsten carbide | Longest life; for constant fibre use |
 
-The P2S shares this family with the X2D, H2D and H2S. Hotends from the P1S, X1C and A1 do not fit. The clip-in hotend makes size changes quick, so a second size is practical here.
+The P2S shares this family with the X2D, H2D, H2S and the left side of the H2C. Hotends from the P1S, X1C and A1 do not fit. The clip-in hotend makes size changes quick, so a second size is practical here.
 
 Bambu's maximum flow figures for this family, in mm³/s:
 
@@ -27,7 +27,7 @@ High flow pays off on large, simple parts. Small or detailed parts are limited b
 
 These hotends are rated to 350 °C, but the printer still stops at 300 °C. A better nozzle does not unlock PPS.
 
-E3D's ObXiDian 500 is sold by third parties for this family. Treat it as an unofficial option and check the profile.
+E3D's ObXiDian 500 is sold by third parties for this family. P2S firmware 01.03.00.00 added support for E3D's high-flow hotend. Bambu Studio 2.8.2 or later has the profile, for 0.4 and 0.6 mm only. Confirm the P2S version before buying.
 
 After a change: set size and flow type on the printer and in the slicer, then run flow calibration.
 
@@ -54,6 +54,7 @@ No upgrade adds a heated chamber. For large ABS, PC or nylon parts, split the de
 
 ## Sources
 
+- [Firmware status by printer](https://bambuhub.net/bambu-firmware-tracker)
 - [nozzle guide by printer](https://makerparts3d.com/blogs/resources/bambu-lab-nozzle-guide), [standard and high-flow hotends](https://www.createeducation.com/marketplace/bambu-hotend-h2-p2s-x2d/), [flow figures](https://shop3duniverse.com/products/bambu-lab-high-flow-hotend-h2-p2s-series), [tungsten carbide](https://us.store.bambulab.com/products/tungsten-carbide-nozzle-h2-p2s), [fibre limits per nozzle](https://filamentfinders.com/guides/nozzle-sizes-explained/)
 - [P2S hotend options](https://bambureviews.com/posts/bambu-lab-p2s-specs/), [third-party hotend](https://www.dekoelectronics.com/en/blogs/inspirations/best-nozzle-for-bambu-lab-p2s-and-x2d), [P2S accessories](https://us.store.bambulab.com/collections/accessories-for-p2s), [fans](https://wiki.bambulab.com/en/filament-acc/acc/fans), [exhaust kit](https://us.store.bambulab.com/products/external-exhaust-fan-kit-p2s), [TPU module](https://www.3djake.com/bambu-lab/tpu-feed-assist-module)
 - Last checked 25 December 2026. Accessories change often: confirm fit and stock on the maker's store before buying. "Worth it" is judgement, not specification.

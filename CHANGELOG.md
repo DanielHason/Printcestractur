@@ -2,6 +2,22 @@
 
 This project uses [semantic versioning](https://semver.org).
 
+## 1.2.0 - 2026-12-26
+
+- New printer guide: Bambu Lab A1
+- New printer guide: Bambu Lab A1 mini
+- New printer guide: Bambu Lab A2L
+- New printer guide: Bambu Lab X1C
+- New printer guide: Bambu Lab H2S
+- New printer guide: Bambu Lab H2C
+- New printer guide: Bambu Lab H2D and H2D Pro
+- New printer guide: Bambu Lab H3C
+- Bambu Studio guide by version, for all 12 printers, from every release note up to 2.9.2.65
+- Guide to two nozzle sizes in one print, for the H2D, P3C and H3C
+- PPS-CF guidance, in the PPA-CF skill
+- Fibre advice for the A series corrected
+- Printer index for the orchestrator, and a check that every printer is connected to every skill that needs it
+
 ## 1.1.0 - 2026-12-25
 
 - New printer guides: Bambu Lab P1S and P2S, with slicing, airflow, maintenance and known issues

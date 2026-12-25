@@ -29,6 +29,7 @@ The toughest and most wear-resistant everyday engineering plastic. It drinks wat
 | P1S | Limited | Bambu rates it "capable". Small parts and dry filament; fibre grades need the hardened hotend and gears |
 | P2S | Fair | Fibre grades run on the stock nozzle, 0.6 mm preferred. Avoid large parts |
 | A1 | No | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
+| A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
 
 ## Starting settings
 

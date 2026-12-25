@@ -53,7 +53,8 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 │   ├── p3c-expert
 │   ├── p2s-expert
 │   ├── p1s-expert
-│   └── a1-expert
+│   ├── a1-expert
+│   └── a1-mini-expert
 ├── Quality
 │   ├── design-qc             pass or fail before every print
 │   └── print-doctor          finds out why a print failed
@@ -71,6 +72,7 @@ Every skill also works on its own. For example, ask "which PETG suits a drawer, 
 | P2S | Automatic airflow, ready for fibre |
 | P1S | The lower-cost enclosed printer |
 | A1 | Open, easy, 256 mm: PLA, PETG and TPU |
+| A1 mini | Compact and open, 180 mm: PLA and small parts |
 
 Each guide covers limits, slicing, nozzles, upgrades, maintenance and known issues.
 

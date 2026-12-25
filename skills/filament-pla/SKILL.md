@@ -29,6 +29,7 @@ The easiest filament to print and the stiffest of the common ones, but it soften
 | P1S | Ideal | Remove the lid or open the door; a warm chamber causes clogs. CF, glow and metal grades need hardened parts |
 | P2S | Ideal | Cooling mode, door shut below 30 °C room temperature. CF works on the stock nozzle |
 | A1 | Ideal | Open air keeps it cool. Bambu PLA-CF needs a hardened nozzle, nothing else |
+| A1 mini | Ideal | The best match. Bambu PLA-CF needs a hardened nozzle |
 
 ## Starting settings
 

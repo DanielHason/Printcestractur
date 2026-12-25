@@ -35,6 +35,7 @@ Ask per printer:
 - **P1S:** are **both** hotend and extruder gears hardened? Is there a lid riser?
 - **P3C:** which bundle, how many tools, and which size and filament is on each?
 - **A1:** is it second-hand or from before 2024 (see its safety checks)? AMS lite, or AMS through the hub? How tall is the part?
+- **A1 mini:** does the design fit 180 mm, or may it be split? AMS lite, or AMS through the hub?
 
 Where to look: the nozzle settings on the printer's screen or in Bambu Studio's device page show size and type as they were entered. On a P1S someone set this by hand, so ask what was really installed.
 

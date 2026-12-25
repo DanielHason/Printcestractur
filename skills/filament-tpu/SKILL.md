@@ -29,6 +29,7 @@ Rubber-like, almost unbreakable and excellent at layer bonding. Moisture and fee
 | P1S | Good | External spool, keep the chamber cool. Only "TPU for AMS" may use the AMS |
 | P2S | Good | External spool that bypasses the buffer. Only "TPU for AMS" may use the AMS |
 | A1 | Good | 90A–95A from the external spool. 85A is listed as not compatible |
+| A1 mini | Good | 95A from the external spool, slowly |
 
 ## Starting settings
 

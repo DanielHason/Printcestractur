@@ -11,6 +11,7 @@ Use this page to load the right printer skill, and to compare printers. It holds
 | P2S | `p2s-expert` | Enclosed, no heater | 1 | 256 256 256 |
 | P1S | `p1s-expert` | Enclosed, no heater | 1 | 256 256 250, minus a front-left corner |
 | A1 | `a1-expert` | Open, moving bed | 1 | 256 256 256 |
+| A1 mini | `a1-mini-expert` | Open, moving bed | 1 | 180 180 180 |
 
 If the printer is not listed, say that there is no skill for it. Take its limits from the maker's page, label them "official" with the link, and use the closest printer in the table only for general advice.
 
@@ -23,7 +24,7 @@ Hotends fit only inside a family, whatever the thread or size looks like.
 | H2, P2S and X2D | X2D, P2S |
 | H3 and P3 | P3C |
 | P1 and X1 | P1S |
-| A series | A1 |
+| A series | A1, A1 mini |
 
 ## Match the job to the printer
 

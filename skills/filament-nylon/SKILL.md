@@ -26,6 +26,8 @@ The toughest and most wear-resistant everyday engineering plastic. It drinks wat
 | X2D main nozzle | Good | Chamber 50–65 °C. A 0.6 mm nozzle is best for CF and GF |
 | X2D auxiliary nozzle | No for the model | PA6-CF is "print with caution" |
 | P3C | Fair | Unfilled easy-print nylon worked in independent testing with glue. Load fibre grades from an external spool; avoid large parts |
+| P1S | Limited | Bambu rates it "capable". Small parts and dry filament; fibre grades need the hardened hotend and gears |
+| P2S | Fair | Fibre grades run on the stock nozzle, 0.6 mm preferred. Avoid large parts |
 
 ## Starting settings
 
@@ -92,6 +94,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu support guide](https://wiki.bambulab.com/en/software/bambu-studio/support)

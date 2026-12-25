@@ -26,6 +26,8 @@ Very strong and impact-resistant, with a deflection temperature of about 112–1
 | X2D main nozzle | Good | Use full chamber heat. Dry thoroughly first |
 | X2D auxiliary nozzle | No | Not its job |
 | P3C | Limited | Small parts only without chamber heat; prefer blends such as PC-ABS or PC-PBT |
+| P1S | Limited | Bambu rates it "capable". The bed stops at 100 °C: small parts, blends such as PC-ABS preferred |
+| P2S | Fair | 110 °C bed helps; small to medium parts |
 
 ## Starting settings
 
@@ -91,6 +93,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu ABS/ASA/PC guide](https://wiki.bambulab.com/en/filament/abs_asa_pc)

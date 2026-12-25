@@ -9,12 +9,17 @@ C = critical, M = major, m = minor. Skip lines that do not apply and say so.
 - M Clearances match the fit type and material
 - M Lead-ins on sliding parts; bed-side joint edges chamfered 0.5 mm
 
+## Setup
+- C Printer, nozzle size and type match what the user really has, on every side or tool used
+- C Filled filament only with hardened parts and a nozzle approved for it
+- M Walls and text suit the nozzle size; clearances were tested with this nozzle
+
 ## Printability
 - C Every file is watertight, one body, in millimetres and fits the bed with margin
 - C Parts sit flat in the agreed orientation with enough bed contact
 - C No unsupported ceiling beyond the material's bridge limit
 - M Overhangs at 45° or better, or supports planned with a partner material
-- M No wall under 1.2 mm unless meant to flex or decorate
+- M No wall under the working wall for the nozzle (1.2 mm for 0.4 mm) unless meant to flex or decorate
 - M Tall thin parts have a brim or are turned
 - m Seams fall on corners or hidden faces
 

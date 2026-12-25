@@ -26,6 +26,8 @@ Rubber-like, almost unbreakable and excellent at layer bonding. Moisture and fee
 | X2D main nozzle | Good | Feed standard 95A and softer from an external spool. Only "TPU for AMS" is approved for the AMS |
 | X2D auxiliary nozzle | No | Soft filament buckles in the long tube |
 | P3C | Excellent | Standard tools take 95A, 90A and 85A. The optional 2.85 mm tool takes down to 75A. Avoid the slot 4 bypass for multi-colour TPU |
+| P1S | Good | External spool, keep the chamber cool. Only "TPU for AMS" may use the AMS |
+| P2S | Good | External spool that bypasses the buffer. Only "TPU for AMS" may use the AMS |
 
 ## Starting settings
 
@@ -91,6 +93,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [X2D filament compatibility](https://filamentpicks.com/bambu-x2d-filament-compatibility/)
 - [P3C buyer's guide](https://eolasprints.com/en-us/blogs/advanced-3d-printing/bambu-lab-p3c-buyers-guide)

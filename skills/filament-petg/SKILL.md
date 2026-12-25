@@ -26,6 +26,8 @@ The default for functional parts: tougher and more heat-resistant than PLA, with
 | X2D main nozzle | Ideal | Chamber 35–50 °C is plenty. Do not run full chamber heat |
 | X2D auxiliary nozzle | Interface only | Printable but not recommended for the model itself; works as the interface under PLA. PETG-CF is "print with caution" |
 | P3C | Ideal | Matte PETG supports came off cleanly in independent testing |
+| P1S | Ideal | Closed is fine in a cool room. CF and GF need the hardened hotend and gears |
+| P2S | Good to ideal | Runs in heating mode, which can weaken overhangs; the P2S skill has the fixes |
 
 ## Starting settings
 
@@ -95,6 +97,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu PETG HF data sheet](https://store.bblcdn.com/3a230e260a3a47c2b0db0156e07eef91.pdf)

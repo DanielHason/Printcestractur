@@ -9,7 +9,9 @@ Decide what to build before anyone models it. A good printed product looks inten
 
 ## 1. Brief
 
-Capture: the job it does, who touches it and how often, what it must fit, loads and heat, where it stands, printer and material, and must-haves against nice-to-haves. Study photos and reference designs for ideas, and describe what you take from them. Do not copy someone's model; check its licence before reusing any file.
+Capture: the job it does, who touches it and how often, what it must fit, loads and heat, where it stands, and must-haves against nice-to-haves. Study photos and reference designs for ideas, and describe what you take from them. Do not copy someone's model; check its licence before reusing any file.
+
+**Know the setup too:** printer, nozzles fitted and owned, upgrades, AMS, filaments and drying. These decide walls, text, splits and supports, so settle them before drawing. [references/setup.md](references/setup.md) has the questions, what each one decides, and design values per nozzle size. Recall saved answers first, ask only what is missing and matters, and put everything in one message with the other brief questions.
 
 ## 2. Reality check
 

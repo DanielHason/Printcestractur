@@ -2,8 +2,12 @@
 
 This project uses [semantic versioning](https://semver.org).
 
-## Unreleased
+## 1.1.0 - 2026-12-25
 
+- New printer guides: Bambu Lab P1S and P2S, with slicing, airflow, maintenance and known issues
+- P1S and P2S ratings in every filament skill
+- Nozzle and upgrade guides for the X2D, P3C, P2S and P1S
+- The design step now asks about printer, nozzles, upgrades and filaments, and adapts walls and text to the nozzle size
 - Quick start in Hebrew
 
 ## 1.0.0 - 2026-12-25

@@ -2,7 +2,7 @@
 
 A team of 3D-printing specialists for Claude. Describe what you want to make, and they take it from idea to checked, print-ready files: design, Autodesk Fusion modelling, filament choice, printer settings, strength checks and strict quality control before anything reaches the printer.
 
-Built for the **Bambu Lab X2D** and **P3C**. Most of the design, filament and QC knowledge applies to other printers too.
+Built for the **Bambu Lab X2D**, **P2S**, **P1S** and **P3C**. Most of the design, filament and QC knowledge applies to other printers too.
 
 ## Install
 
@@ -50,6 +50,8 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 │   └── filament-support-materials
 ├── Printers
 │   ├── x2d-expert            two nozzles, heated chamber
+│   ├── p2s-expert            automatic airflow, fibre-ready
+│   ├── p1s-expert            the budget enclosed printer
 │   └── p3c-expert            tool changer, many colours, TPU
 ├── Quality
 │   ├── design-qc             pass or fail before every print

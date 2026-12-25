@@ -58,7 +58,8 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 │   ├── a2l-expert
 │   ├── x1c-expert
 │   ├── h2s-expert
-│   └── h2c-expert
+│   ├── h2c-expert
+│   └── h2d-expert
 ├── Quality
 │   ├── design-qc             pass or fail before every print
 │   └── print-doctor          finds out why a print failed
@@ -81,6 +82,7 @@ Every skill also works on its own. For example, ask "which PETG suits a drawer, 
 | X1C | Enclosed and fibre-ready. Out of production, supported into 2031 |
 | H2S | Large, one hot nozzle, heated chamber: big engineering parts |
 | H2C | Swaps up to seven hotends: many materials, little waste, engineering heat |
+| H2D | Large, two equal nozzles, heated chamber: two-material and engineering parts |
 
 Each guide covers limits, slicing, nozzles, upgrades, maintenance and known issues.
 

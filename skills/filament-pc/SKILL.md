@@ -34,6 +34,7 @@ Very strong and impact-resistant, with a deflection temperature of about 112–1
 | X1C | Fair | Bambu rates it "ideal", but without chamber heat keep parts small to medium |
 | H2S | Ideal | 60 °C chamber, dry filament, glue |
 | H2C | Ideal | 60 °C chamber, dry filament, glue |
+| H2D | Ideal | 60 °C chamber, dry filament, glue |
 
 ## Starting settings
 

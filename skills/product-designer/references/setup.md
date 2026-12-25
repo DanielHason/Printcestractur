@@ -40,6 +40,7 @@ Ask per printer:
 - **X1C:** is the mains 110 V or 220 V (it changes the bed limit)? Is there a lid riser? Any non-original hotend or firmware?
 - **H2S:** is it the Laser Edition? How is it vented? Which dryer is available for engineering filament?
 - **H2C:** how many induction hotends of the wanted size are owned? What is on the left? Is a Filament Track Switch fitted?
+- **H2D:** what is on **each** side? How many hotends of the wanted size? Filament Track Switch, TPU kit or Laser Edition?
 
 Where to look: the nozzle settings on the printer's screen or in Bambu Studio's device page show size and type as they were entered. On a P1S someone set this by hand, so ask what was really installed.
 

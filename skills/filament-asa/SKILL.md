@@ -34,6 +34,7 @@ ABS that survives sunlight, with a little more heat resistance. The right choice
 | X1C | Good | As ABS: closed and soaked. Large flat parts can still lift |
 | H2S | Ideal | 60 °C chamber, brim and soak for full-size parts |
 | H2C | Ideal | 60 °C chamber, either side. Useful support under nylon and PET-CF |
+| H2D | Ideal | 60–65 °C chamber. Useful support under nylon and PET-CF |
 
 ## Starting settings
 

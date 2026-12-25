@@ -28,6 +28,14 @@ Tough, heat-resistant and easy to finish. It shrinks as it cools, so it needs a 
 | P3C | Fair | Enclosed but not heated: fine for small and medium parts. Preheat with the bed, add a brim and avoid large flat parts |
 | P1S | Good | Small and medium parts. Closed, 100 °C bed, 15–20 min soak, auxiliary fan off. GF and CF need hardened parts |
 | P2S | Good | As the P1S, with a 110 °C bed and better heat keeping. Large flat parts can still lift |
+| A1 | Not recommended | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
+| A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
+| A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
+| X1C | Good | Small and medium parts. Closed, bed at 100–110 °C, 15–20 min soak, auxiliary fan off |
+| H2S | Ideal | 60 °C chamber. The first choice for ABS over 256 mm; brim and soak for full-size parts |
+| H2C | Ideal | 60 °C chamber, either side |
+| H2D | Ideal | 60–65 °C chamber, brim and soak for large parts |
+| H3C | Ideal | 60 °C chamber, soak large parts |
 
 ## Starting settings
 
@@ -93,7 +101,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu ABS/ASA/PC guide](https://wiki.bambulab.com/en/filament/abs_asa_pc)

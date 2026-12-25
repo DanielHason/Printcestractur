@@ -28,6 +28,14 @@ The default for functional parts: tougher and more heat-resistant than PLA, with
 | P3C | Ideal | Matte PETG supports came off cleanly in independent testing |
 | P1S | Ideal | Closed is fine in a cool room. CF and GF need the hardened hotend and gears |
 | P2S | Good to ideal | Runs in heating mode, which can weaken overhangs; the P2S skill has the fixes |
+| A1 | Ideal | Keep out of draughts; slower than PLA. Dry it, since AMS lite is open |
+| A1 mini | Good | Bed at 70–80 °C; clean plate and a brim in a cold room |
+| A2L | Good | Large flat parts can lift: brim, approved adhesive, rounded corners. PETG-CF needs a hardened nozzle |
+| X1C | Ideal | Closed is fine in a cool room. CF and GF run on the stock nozzle |
+| H2S | Ideal | No chamber heat. CF and GF run on the stock nozzle |
+| H2C | Ideal | Good partner for PLA as support interface. CF not on a 0.4 mm high-flow hotend |
+| H2D | Ideal | No chamber heat. Works as support interface under PLA, and the reverse |
+| H3C | Ideal | One tool each for PETG and PLA gives clean supports |
 
 ## Starting settings
 
@@ -97,7 +105,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu PETG HF data sheet](https://store.bblcdn.com/3a230e260a3a47c2b0db0156e07eef91.pdf)

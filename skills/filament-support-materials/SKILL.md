@@ -27,6 +27,14 @@ The right partner material lets supports touch the part with no gap, so undersid
 | P3C | Ideal | Give the interface its own tool: almost no purge |
 | P1S | Works | One nozzle: every interface layer costs two purges. Use it for a few flat undersides |
 | P2S | Works | Same single-nozzle purging. PLA and PETG in one job share one airflow mode |
+| A1 | Works | Single nozzle: each interface layer purges twice. Dry PVA from a dry box, not the AMS lite |
+| A1 mini | Works | Single nozzle: each interface layer purges twice. Keep PVA dry and out of the AMS lite |
+| A2L | Works | Single nozzle: each interface layer purges twice. Bambu lists supports for PLA and PETG, and PVA |
+| X1C | Works | One nozzle: every interface layer costs two purges. Use it for a few flat undersides |
+| H2S | Works | One nozzle: every interface layer costs two purges |
+| H2C | Ideal | Interface on one side, model on the other: almost no purge |
+| H2D | Ideal | One nozzle for the interface: almost no purge |
+| H3C | Ideal | A tool of its own for the interface. PVA and BVOH must stay dry: use a drying slot |
 
 ## Starting settings
 
@@ -37,7 +45,8 @@ Start from the matching Bambu Studio preset and change one thing at a time. If t
 | Top Z distance | 0 mm with a true partner material; about 0.2 mm with the same material |
 | Top interface spacing | 0 mm |
 | Interface layers | 2–3 |
-| PVA | 55 °C drying for 8 h, required; feed dry |
+| PVA | 55 °C drying for 8 h, required; feed dry. Bottom Z distance 0 under PLA |
+| Support style | Accept Bambu Studio's offer for support materials: hybrid tree, interlaced rectilinear, no bottom interface |
 | Interface pattern | Concentric or rectilinear; follow the slicer prompt |
 
 ## Sub-types
@@ -62,7 +71,7 @@ Heat deflection figures are lab values at a light load, not safe working tempera
 
 ## Supports
 
-Never pair materials whose temperatures clash. Bambu warns that Support for PLA under ABS, ASA, PC or nylon can clog the nozzle.
+Never pair materials whose temperatures clash. Bambu's H2C guide rules out high-temperature filament (ABS, ASA, PC, nylon, PET, PPA, PPS) together with low-temperature filament (PLA, PETG, TPU, PVA, BVOH). Since version 2.9.1 Bambu Studio only warns. Follow the same rule on every printer with chamber heat. Bambu warns that Support for PLA under ABS, ASA, PC or nylon can clog the nozzle.
 
 ## Common failures
 
@@ -90,7 +99,9 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Bambu Studio [2.9.1](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-9-1), [2.8.2](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-8-2-60), [2.0.0](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-0-0)
+- [Bambu H2C filament guide](https://wiki.bambulab.com/en/h2c/h2c-filament-printing-guide)
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu support guide](https://wiki.bambulab.com/en/software/bambu-studio/support)
 - [Support pairings](https://bambuhub.net/articles/bambu-studio-supports)

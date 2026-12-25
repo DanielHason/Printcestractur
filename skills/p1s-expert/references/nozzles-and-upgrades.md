@@ -12,7 +12,7 @@ What each nozzle size means for the design is in the `product-designer` setup re
 | 0.6 mm | Hardened steel | Functional parts; other fibre grades |
 | 0.8 mm | Hardened steel | Large, rough parts |
 
-They swap between P1P, P1S and X1C. Hotends from the P2S, X2D, H2 and A1 do not fit. The printer limit stays 300 °C, whatever the part is rated for.
+The bare hotend swaps between P1P, P1S and X1C; the complete assembly with fan and heater does not. Hotends from the P2S, X2D, H2 and A1 do not fit. The printer limit stays 300 °C, whatever the part is rated for.
 
 **Hardened means two parts:** hotend and extruder gears. Bambu sells them together as a Hardened Steel Upgrade Combo. Ask about both, because owners often change only the nozzle.
 

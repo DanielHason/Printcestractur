@@ -27,7 +27,7 @@ Bambu advertises 0.2, 0.4, 0.6 and 0.8 mm in one print. Use it on purpose:
 | 0.6 or 0.8 mm | Infill and thick hidden areas |
 | 2.85 mm TPU | Soft grips, seals and hinges |
 
-Each size needs its own calibration for each filament. Run an alignment test before a part that depends on two tools meeting exactly.
+The rules and layer heights are in the `product-designer` setup reference. Each size needs its own calibration for each filament. Run an alignment test before a part that depends on two tools meeting exactly.
 
 ## Upgrades
 

@@ -28,6 +28,14 @@ Very strong and impact-resistant, with a deflection temperature of about 112–1
 | P3C | Limited | Small parts only without chamber heat; prefer blends such as PC-ABS or PC-PBT |
 | P1S | Limited | Bambu rates it "capable". The bed stops at 100 °C: small parts, blends such as PC-ABS preferred |
 | P2S | Fair | 110 °C bed helps; small to medium parts |
+| A1 | No | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
+| A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
+| A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
+| X1C | Fair | Bambu rates it "ideal", but without chamber heat keep parts small to medium |
+| H2S | Ideal | 60 °C chamber, dry filament, glue |
+| H2C | Ideal | 60 °C chamber, dry filament, glue |
+| H2D | Ideal | 60 °C chamber, dry filament, glue |
+| H3C | Ideal | 60 °C chamber, dry filament, glue |
 
 ## Starting settings
 
@@ -93,7 +101,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [Bambu ABS/ASA/PC guide](https://wiki.bambulab.com/en/filament/abs_asa_pc)

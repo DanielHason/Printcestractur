@@ -1,0 +1,10 @@
+{
+  "name": "printcestractur",
+  "version": "1.0.0",
+  "description": "3D-printing specialists for Claude: product design, Autodesk Fusion, filaments, Bambu Lab X2D and P3C, strength checks, QC and a private second brain.",
+  "author": { "name": "DanielHason", "url": "https://github.com/DanielHason" },
+  "homepage": "https://github.com/DanielHason/Printcestractur",
+  "repository": "https://github.com/DanielHason/Printcestractur",
+  "license": "MIT",
+  "keywords": ["3d-printing", "bambu-lab", "x2d", "p3c", "fusion", "filament", "cad"]
+}

@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Check the repository before publishing: skills, links, numbers of skills and private data.
+
+Usage: python3 scripts/check_repo.py [--online]
+--online also opens every web link except catalogue data sheets. Standard library only.
+"""
+import json
+import pathlib
+import re
+import subprocess
+import sys
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SELF = pathlib.Path(__file__).resolve()
+errors = []
+
+
+def tracked():
+    try:
+        out = subprocess.run(["git", "-C", str(ROOT), "ls-files", "-co", "--exclude-standard"],
+                             capture_output=True, text=True, check=True).stdout.splitlines()
+        return [ROOT / p for p in out if (ROOT / p).is_file()]
+    except (OSError, subprocess.CalledProcessError):
+        return [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and "__pycache__" not in p.parts]
+
+
+PRIVATE = {
+    "email address": r"[\w.+-]+@[\w-]+\.[a-z]{2,}",
+    "home folder path": r"(/Users/|/home/|C:\\Users\\)\w+",
+    "secret key": r"(sk-[A-Za-z0-9-]{16,}|gh[pousr]_\w{20,}|github_pat_\w{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY)",
+    "phone number": r"(?<![\w/.=-])\+\d{1,3}[ -]\d{2,4}[ -]\d{3,4}[ -]?\d{3,4}\b",
+}
+files = tracked()
+links = set()
+for f in files:
+    rel = f.relative_to(ROOT)
+    try:
+        text = f.read_text(encoding="utf-8")
+    except UnicodeDecodeError:
+        errors.append(f"{rel}: binary file, not expected here")
+        continue
+    if f != SELF:
+        for what, pattern in PRIVATE.items():
+            for m in re.finditer(pattern, text):
+                errors.append(f"{rel}: possible {what}: {m.group(0)}")
+    if f.suffix != ".md":
+        continue
+    prose = re.sub(r"```.*?```", "", text, flags=re.S)
+    for target in re.findall(r"\]\(([^)\s]+)\)", prose):
+        if target.startswith("http"):
+            if not f.name.startswith("catalog-"):
+                links.add(target)
+        elif not target.startswith("#") and not (f.parent / target.split("#")[0]).exists():
+            errors.append(f"{rel}: broken link {target}")
+
+names = set()
+for folder in sorted((ROOT / "skills").iterdir()):
+    if not folder.is_dir():
+        continue
+    names.add(folder.name)
+    skill = folder / "SKILL.md"
+    head = re.match(r"---\nname: (.+)\ndescription: (.+)\n---\n", skill.read_text(encoding="utf-8")) if skill.exists() else None
+    if not head:
+        errors.append(f"{folder.name}: SKILL.md missing, or its header is not name + one-line description")
+        continue
+    if head[1] != folder.name:
+        errors.append(f"{folder.name}: name in header is {head[1]}")
+    if len(head[2]) > 1024 or re.search(r"[<>]|: |^[\"'\[{]", head[2]):
+        errors.append(f"{folder.name}: description too long, or has characters that break the header")
+    if len(skill.read_text(encoding="utf-8").splitlines()) > 500:
+        errors.append(f"{folder.name}: SKILL.md is over 500 lines")
+
+KNOWN = r"`((?:filament|3d)-[a-z0-9-]+|[a-z0-9]+-(?:expert|designer|check|qc|doctor|brain|fit))`"
+for f in files:
+    if f.suffix == ".md":
+        for name in re.findall(KNOWN, f.read_text(encoding="utf-8")):
+            if name not in names:
+                errors.append(f"{f.relative_to(ROOT)}: mentions unknown skill {name}")
+readme = (ROOT / "README.md").read_text(encoding="utf-8")
+errors += [f"README.md does not mention {n}" for n in sorted(names) if n not in readme]
+for name in ("plugin.json", "marketplace.json"):
+    json.loads((ROOT / ".claude-plugin" / name).read_text(encoding="utf-8"))
+
+if "--online" in sys.argv:
+    for url in sorted(links):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            urllib.request.urlopen(req, timeout=20).close()
+        except Exception as err:  # any failure is worth a look
+            print(f"check by hand: {url} ({err})")
+
+for e in errors:
+    print("ERROR", e)
+print(f"{len(names)} skills, {len(files)} files, {len(links)} web links, {len(errors)} errors")
+sys.exit(1 if errors else 0)

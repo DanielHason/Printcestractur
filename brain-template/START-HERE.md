@@ -4,8 +4,11 @@ Private notes from my 3D-printing projects. Claude reads this file first, then o
 
 ## My setup
 
-- Printers:
-- Nozzles:
+- Printers (Combo or standalone):
+- Nozzles fitted (size, material, standard or high flow; each side or tool):
+- Other nozzles owned:
+- Upgrades and accessories:
+- AMS and drying:
 - Plates:
 - Usual filaments:
 - CAD:

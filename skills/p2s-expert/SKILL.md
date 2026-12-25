@@ -43,6 +43,8 @@ Safe design size: 246 × 246 × 246 mm. It leaves room for a brim. For the mesh 
 - P2S nozzles also fit the H2D, but not the A1. P1S hotends do not fit.
 - Use 0.6 mm for nylon and PET with fibre. Never use 0.2 mm for filled filament.
 
+Every nozzle and upgrade option, with what fits and what it changes: [references/nozzles-and-upgrades.md](references/nozzles-and-upgrades.md). Read it whenever nozzle size, high flow, fibre or accessories come up.
+
 Material ratings are in the "Printer fit" table of each filament skill.
 
 ## AMS

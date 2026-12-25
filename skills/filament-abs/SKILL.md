@@ -28,6 +28,7 @@ Tough, heat-resistant and easy to finish. It shrinks as it cools, so it needs a 
 | P3C | Fair | Enclosed but not heated: fine for small and medium parts. Preheat with the bed, add a brim and avoid large flat parts |
 | P1S | Good | Small and medium parts. Closed, 100 °C bed, 15–20 min soak, auxiliary fan off. GF and CF need hardened parts |
 | P2S | Good | As the P1S, with a 110 °C bed and better heat keeping. Large flat parts can still lift |
+| A1 | Not recommended | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
 
 ## Starting settings
 

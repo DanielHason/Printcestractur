@@ -28,6 +28,7 @@ The toughest and most wear-resistant everyday engineering plastic. It drinks wat
 | P3C | Fair | Unfilled easy-print nylon worked in independent testing with glue. Load fibre grades from an external spool; avoid large parts |
 | P1S | Limited | Bambu rates it "capable". Small parts and dry filament; fibre grades need the hardened hotend and gears |
 | P2S | Fair | Fibre grades run on the stock nozzle, 0.6 mm preferred. Avoid large parts |
+| A1 | No | Open frame, no warm air: parts lift and split. Bambu does not recommend it |
 
 ## Starting settings
 

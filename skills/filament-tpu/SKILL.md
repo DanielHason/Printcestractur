@@ -28,6 +28,7 @@ Rubber-like, almost unbreakable and excellent at layer bonding. Moisture and fee
 | P3C | Excellent | Standard tools take 95A, 90A and 85A. The optional 2.85 mm tool takes down to 75A. Avoid the slot 4 bypass for multi-colour TPU |
 | P1S | Good | External spool, keep the chamber cool. Only "TPU for AMS" may use the AMS |
 | P2S | Good | External spool that bypasses the buffer. Only "TPU for AMS" may use the AMS |
+| A1 | Good | 90A–95A from the external spool. 85A is listed as not compatible |
 
 ## Starting settings
 

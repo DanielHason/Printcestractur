@@ -28,6 +28,7 @@ Very stiff, very heat-resistant (deflects at about 205 °C on annealed specimens
 | P3C | Fair | External spool recommended. Small and medium parts |
 | P1S | Not on stock parts | Only with the hardened hotend and gears; 0.6 mm, external spool |
 | P2S | Fair | On Bambu's supported list. 0.6 mm nozzle, external spool, small and medium parts |
+| A1 | No | Bambu does not recommend PET or fibre-filled engineering filament here |
 
 ## Starting settings
 

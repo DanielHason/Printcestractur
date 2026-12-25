@@ -26,6 +26,7 @@ The top end of what a 300 °C printer can make: very strong, very stiff, with a 
 | P3C | Marginal | External spool only and no chamber heat. Small parts at most |
 | P1S | No | Bed stops at 100 °C, no chamber heat, and stock parts are not hardened |
 | P2S | Marginal | On Bambu's supported list, but at the nozzle limit and without chamber heat. Small parts at most |
+| A1 | No | Needs a hot bed, warm chamber and hardened parts |
 
 ## Starting settings
 

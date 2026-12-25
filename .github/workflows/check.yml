@@ -6,8 +6,16 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # Plain git instead of actions/checkout, which could not fetch this SHA-256 repository
+      - name: Get the code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+          git fetch --quiet origin "$GITHUB_REF"
+          git checkout --quiet FETCH_HEAD
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install numpy scipy

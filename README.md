@@ -2,7 +2,7 @@
 
 A team of 3D-printing specialists for Claude. Describe what you want to make, and they take it from idea to checked, print-ready files: design, Autodesk Fusion modelling, filament choice, printer settings, strength checks and strict quality control before anything reaches the printer.
 
-Built for the **Bambu Lab X2D**, **P2S**, **P1S** and **P3C**. Most of the design, filament and QC knowledge applies to other printers too.
+Built for [Bambu Lab printers](#printers). Most of the design, filament and QC knowledge applies to other brands too.
 
 ## Install
 
@@ -48,11 +48,11 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 │   ├── filament-pet-cf
 │   ├── filament-ppa-cf
 │   └── filament-support-materials
-├── Printers
-│   ├── x2d-expert            two nozzles, heated chamber
-│   ├── p2s-expert            automatic airflow, fibre-ready
-│   ├── p1s-expert            the budget enclosed printer
-│   └── p3c-expert            tool changer, many colours, TPU
+├── Printers                  limits, slicing, nozzles, upgrades, upkeep
+│   ├── x2d-expert
+│   ├── p3c-expert
+│   ├── p2s-expert
+│   └── p1s-expert
 ├── Quality
 │   ├── design-qc             pass or fail before every print
 │   └── print-doctor          finds out why a print failed
@@ -60,6 +60,17 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 ```
 
 Every skill also works on its own. For example, ask "which PETG suits a drawer, and what is the black SKU?"
+
+## Printers
+
+| Printer | In short |
+|---|---|
+| X2D | Two nozzles and a heated chamber |
+| P3C | Tool changer: many colours, soft TPU |
+| P2S | Automatic airflow, ready for fibre |
+| P1S | The lower-cost enclosed printer |
+
+Each guide covers limits, slicing, nozzles, upgrades, maintenance and known issues.
 
 ## What makes it careful
 

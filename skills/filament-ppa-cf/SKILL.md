@@ -32,6 +32,7 @@ The top end of what a 300 °C printer can make, and a good fit for the 350 °C p
 | X1C | Marginal | At the nozzle limit and without chamber heat. Small parts at most |
 | H2S | Good | Nozzle and chamber suit it. 0.6 mm, glue, external dry feed |
 | H2C | Good | **Left hotend only**, also for PPS-CF. 0.6 mm, glue, external dry feed |
+| H2D | Good | **Left nozzle**, also for PPS-CF. 0.6 mm, glue, external dry feed |
 
 ## Starting settings
 

@@ -34,6 +34,7 @@ The easiest filament to print and the stiffest of the common ones, but it soften
 | X1C | Ideal | Remove the lid or open the door; a warm chamber causes clogs. CF, glow and metal grades run on the stock nozzle |
 | H2S | Ideal | Cooling mode, door shut. More printer than PLA needs |
 | H2C | Ideal | Up to seven colours without nozzle purging. Cooling mode, door shut |
+| H2D | Ideal | Cooling mode, door shut. Two colours without purge |
 
 ## Starting settings
 

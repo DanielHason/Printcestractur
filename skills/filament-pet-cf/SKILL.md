@@ -34,6 +34,7 @@ Very stiff, very heat-resistant (deflects at about 205 °C on annealed specimens
 | X1C | Fair | 0.6 mm nozzle, external spool, small and medium parts |
 | H2S | Ideal | 0.6 mm nozzle, glue, external dry feed |
 | H2C | Good | **Left hotend only**, 0.6 mm preferred, external dry feed |
+| H2D | Ideal | **Left nozzle**, 0.6 mm, about 50 °C chamber, external dry feed |
 
 ## Starting settings
 

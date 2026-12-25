@@ -16,6 +16,7 @@ Use this page to load the right printer skill, and to compare printers. It holds
 | X1C | `x1c-expert` | Enclosed, no heater | 1 | 256 256 250, minus a front-left corner |
 | H2S | `h2s-expert` | Enclosed, 65 °C heated chamber, 350 °C nozzle | 1 | 340 320 340 |
 | H2C | `h2c-expert` | Enclosed, 65 °C heated chamber, 350 °C nozzle | 2: fixed left, swapping right (up to 7 hotends) | both sides 300 320 320; left only 325 320 320 |
+| H2D | `h2d-expert` | Enclosed, 65 °C heated chamber, 350 °C nozzle | 2, equal | both nozzles 300 320 320; one nozzle 325 320 325 |
 
 If the printer is not listed, say that there is no skill for it. Take its limits from the maker's page, label them "official" with the link, and use the closest printer in the table only for general advice.
 
@@ -25,7 +26,7 @@ Hotends fit only inside a family, whatever the thread or size looks like.
 
 | Family | Printers here |
 |---|---|
-| H2, P2S and X2D | X2D, P2S, H2S, H2C (left side) |
+| H2, P2S and X2D | X2D, P2S, H2S, H2C (left side), H2D |
 | H2C induction | H2C (right side) |
 | H3 and P3 | P3C |
 | P1 and X1 | P1S, X1C |

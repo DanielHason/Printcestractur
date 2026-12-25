@@ -48,13 +48,17 @@ Bambu's own profiles use a 60 °C chamber for ABS, ASA, PC and fibre-filled nylo
 
 | Material | Side |
 |---|---|
-| PET-CF, PPA-CF, PPS-CF | **Left only**: the induction hotends do not support them |
+| PET-CF, PPA-CF, PPS-CF | **Left only**: these brittle filaments can snap in the tube on the right side |
 | TPU 85A | **Right only**, standard 0.6 or 0.8 mm hotend. It clogs the left one |
 | TPU 90A and 95A HF | Either side, standard 0.4 mm or larger |
 | Soft TPU with a rigid material | TPU right, rigid left. The rack alone cannot mix them, because TPU cannot be unloaded automatically |
 | Everything else | Either side |
 
 Some shops list 85A as unsupported; the table follows Bambu's guide. Reports of TPU trouble on the H2C are frequent. Use current firmware and 0.6 mm, print 30–50% slower, and test before a long job. Per-material ratings are in each filament skill.
+
+**Do not mix hot and cool materials.** Bambu Studio blocks jobs that combine a high-temperature filament (ABS, ASA, PC, nylon, PET, PPA, PPS) with a low-temperature one (PLA, PETG, TPU, PVA). So support for ABS or nylon must be a high-temperature material too.
+
+**PVA:** works with PLA on either side. Never print PVA on one side and PETG on the other: the hot bed softens the PVA and clogs it.
 
 ## AMS
 

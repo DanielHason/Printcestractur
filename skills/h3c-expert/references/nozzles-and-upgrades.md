@@ -24,6 +24,8 @@ Bambu's maximum flow:
 | High flow 0.4 mm | 40 mm³/s | 32 mm³/s |
 | High flow 0.6 and 0.8 mm | 40 mm³/s | 40 mm³/s |
 
+For 1.75 mm TPU use a standard 0.4 mm or larger hotend. High flow is not recommended for 90A and 85A.
+
 ## Mixed sizes in one print
 
 Sizes, and standard with high flow, can be mixed in one print. Two useful starting sets:
@@ -33,9 +35,8 @@ Sizes, and standard with high flow, can be mixed in one print. Two useful starti
 | Fast functional part with a clean face | 0.4 mm for outer walls, 0.6 or 0.8 mm for infill, one tool for support interface |
 | Detailed model with lettering | 0.2 mm for text and dials, 0.4 mm for the rest |
 
-- Design for it: a feature meant for the 0.2 mm tool should be a separate body or colour, so it can be assigned.
+- The rules and layer heights are in the `product-designer` setup reference.
 - Each size needs its own calibration for each filament.
-- Colours tied to a tool are tied to its size. Two sizes of one colour need two spools.
 
 ## Upgrades
 
@@ -45,9 +46,12 @@ Sizes, and standard with high flow, can be mixed in one print. Two useful starti
 | Extra 2.85 mm PrintTool | A second soft filament | Two hardnesses or colours of soft TPU |
 | Buffer for External AMS | Up to four more AMS units through tool 1, 24 filaments, with purging | More than nine colours |
 | CraftTools | Cutting, drawing, debossing and foil | Stickers, card, leather, marked surfaces |
-| AMS HT or a separate dryer | Drying beyond the two built-in slots | Several damp-sensitive filaments |
+| AMS HT or a separate dryer | Drying beyond the two built-in slots. An AMS 2 Pro needs its own power adapter here | Several damp-sensitive filaments |
+| Vision Encoder plate, the same one as the H2C | Motion calibration | Long accurate parts |
 | Outside venting or air purifier | Fewer fumes | ABS and ASA indoors |
 | Low stand | Reach the spools on top | The printer would stand on a normal table |
+
+**No laser:** the H3C supports cutting and drawing only. The TPU Feed Assist Module is not needed here.
 
 **Plates:** use H3C plates. Bambu does not recommend H2C or A2L plates, which leave about 2 mm to the tool rack.
 

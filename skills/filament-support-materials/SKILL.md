@@ -70,7 +70,7 @@ Heat deflection figures are lab values at a light load, not safe working tempera
 
 ## Supports
 
-Never pair materials whose temperatures clash. Bambu warns that Support for PLA under ABS, ASA, PC or nylon can clog the nozzle.
+Never pair materials whose temperatures clash. On the H2C, Bambu Studio blocks high-temperature filament (ABS, ASA, PC, nylon, PET, PPA, PPS) together with low-temperature filament (PLA, PETG, TPU, PVA, BVOH). Follow the same rule on every printer with chamber heat. Bambu warns that Support for PLA under ABS, ASA, PC or nylon can clog the nozzle.
 
 ## Common failures
 
@@ -98,6 +98,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- [Bambu H2C filament guide](https://wiki.bambulab.com/en/h2c/h2c-filament-printing-guide)
 - Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu support guide](https://wiki.bambulab.com/en/software/bambu-studio/support)

@@ -71,6 +71,8 @@ General goals, walls and first-layer advice are in the `x2d-expert` slicing refe
 | Automatic filament loading | X2D with AMS 2 Pro |
 | Low shelf height | X2D |
 
+A tool changer with engineering heat or parts over 256 mm is the H3C: see `h3c-expert`.
+
 ## Sources
 
 - [Buyer's guide](https://eolasprints.com/en-us/blogs/advanced-3d-printing/bambu-lab-p3c-buyers-guide), [review](https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review), [Bambu Lab page](https://bambulab.com/en/support/buying-guide/bambu-lab-p3c)

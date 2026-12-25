@@ -59,11 +59,11 @@ Start from the matching Bambu Studio preset and change one thing at a time. If t
 
 The step above PPA: about 264 °C heat deflection, very low water uptake, strong chemical resistance. Expensive.
 
-- **Printers:** only those with a 350 °C nozzle and a heated chamber. Bambu lists the X1E, H2S, H2D and H2C. Printers that stop at 300 °C cannot run it.
+- **Printers:** only those with a 350 °C nozzle and a heated chamber. Bambu's fibre guide lists the X1E, H2S, H2D and H2C, and the H3C's specification lists PPS-CF too. Printers that stop at 300 °C cannot run it.
 - Nozzle 310–340 °C, 0.6 mm hardened preferred; bed 100–120 °C with glue; speed under 100 mm/s.
-- Bambu asks for a chamber of 60–90 °C. The H2 series reaches 65, the low end, so expect less strength across layers.
+- Bambu asks for a chamber of 60–90 °C. The H2 series and H3C reach 65, the low end, so expect less strength across layers.
 - Dry at 100–140 °C for 8–12 h. No AMS gets that hot: use an oven made for drying, never a kitchen oven that is also used for food.
-- No AMS can feed it. Use a sealed dry box and an external feed.
+- Bambu's fibre guide says no AMS can feed it. The newer AMS 3H lists it, but the H3C guide still advises an external spool for fibre. Use a sealed dry box and an external feed.
 
 ## Design rules
 
@@ -98,6 +98,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
+- [H3C specification](https://bambulab.com/en/h3c/specs)
 - [Bambu fibre guide: PET-CF, PPA-CF, PPS-CF](https://wiki.bambulab.com/en/filament/petcf_ppacf), [PPS-CF data](https://www.print3dindex.com/materials/bambu-lab-pps-cf), [Bambu PPS-CF data sheet](https://wiki.bambulab.com/filament-acc/absgf-pa6gf/26f4f40359484040a8660c9150a90fc0.pdf)
 - P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)

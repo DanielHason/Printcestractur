@@ -103,7 +103,7 @@ Lessons, measurements and project notes live in a folder on your computer. This 
 
 - Fusion modelling needs Autodesk Fusion with its connector enabled in Claude. Without it, Claude can still plan, advise and check exported files.
 - The check scripts need Python 3 with numpy and scipy. Claude runs them for you where it can.
-- P3C advice is based on published specifications and early reviews, because the printer is new.
+- P3C, H3C and A2L advice is based on published specifications and early reviews, because these printers are new.
 - Settings are starting points. Confirm colours, SKUs and stock on the maker's store before you buy.
 - Do not use printed parts where failure could hurt someone without proper engineering and testing.
 

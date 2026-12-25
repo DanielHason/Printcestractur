@@ -32,6 +32,7 @@ ABS that survives sunlight, with a little more heat resistance. The right choice
 | A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
 | A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
 | X1C | Good | As ABS: closed and soaked. Large flat parts can still lift |
+| H2S | Ideal | 60 °C chamber, brim and soak for full-size parts |
 
 ## Starting settings
 

@@ -56,7 +56,8 @@ If you install this as a plugin in Claude Code, commands carry the plugin name: 
 │   ├── a1-expert
 │   ├── a1-mini-expert
 │   ├── a2l-expert
-│   └── x1c-expert
+│   ├── x1c-expert
+│   └── h2s-expert
 ├── Quality
 │   ├── design-qc             pass or fail before every print
 │   └── print-doctor          finds out why a print failed
@@ -77,6 +78,7 @@ Every skill also works on its own. For example, ask "which PETG suits a drawer, 
 | A1 mini | Compact and open, 180 mm: PLA and small parts |
 | A2L | Large and open, 330 × 320 × 325 mm: big PLA and PETG parts |
 | X1C | Enclosed and fibre-ready. Out of production, supported into 2031 |
+| H2S | Large, one hot nozzle, heated chamber: big engineering parts |
 
 Each guide covers limits, slicing, nozzles, upgrades, maintenance and known issues.
 

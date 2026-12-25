@@ -35,6 +35,7 @@ Very strong and impact-resistant, with a deflection temperature of about 112–1
 | H2S | Ideal | 60 °C chamber, dry filament, glue |
 | H2C | Ideal | 60 °C chamber, dry filament, glue |
 | H2D | Ideal | 60 °C chamber, dry filament, glue |
+| H3C | Ideal | 60 °C chamber, dry filament, glue |
 
 ## Starting settings
 

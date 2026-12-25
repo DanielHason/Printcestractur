@@ -35,6 +35,7 @@ Rubber-like, almost unbreakable and excellent at layer bonding. Moisture and fee
 | H2S | Good | External feed, chamber heat off. Only "TPU for AMS" may use the AMS |
 | H2C | Fair | Known trouble spot: current firmware, 0.6 mm, slow. 85A on the right side only |
 | H2D | Good | On the right with a rigid partner; 85A on the right only. 0.6 mm preferred, external feed |
+| H3C | Ideal | 75A on the 2.85 mm tool, 1.75 mm grades through the bypass. No hot chamber |
 
 ## Starting settings
 

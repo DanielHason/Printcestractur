@@ -35,6 +35,7 @@ Tough, heat-resistant and easy to finish. It shrinks as it cools, so it needs a 
 | H2S | Ideal | 60 °C chamber. The first choice for ABS over 256 mm; brim and soak for full-size parts |
 | H2C | Ideal | 60 °C chamber, either side |
 | H2D | Ideal | 60–65 °C chamber, brim and soak for large parts |
+| H3C | Ideal | 60 °C chamber, soak large parts |
 
 ## Starting settings
 

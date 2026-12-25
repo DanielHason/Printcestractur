@@ -32,6 +32,7 @@ The toughest and most wear-resistant everyday engineering plastic. It drinks wat
 | A1 mini | No | The bed stops at 80 °C and the frame is open. Bambu does not recommend it |
 | A2L | No | The bed stops at 80 °C and the frame is open. Not on Bambu's list for this printer |
 | X1C | Fair | Fibre grades run on the stock nozzle, 0.6 mm preferred. Small to medium parts, dry filament |
+| H2S | Ideal | 60 °C chamber. Fibre grades with a 0.6 mm nozzle; feed CF from a dry box |
 
 ## Starting settings
 

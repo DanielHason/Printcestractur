@@ -32,6 +32,7 @@ Rubber-like, almost unbreakable and excellent at layer bonding. Moisture and fee
 | A1 mini | Good | 95A from the external spool, slowly |
 | A2L | Good | External spool. Dry 90A printed well in an independent test |
 | X1C | Good | External spool, keep the chamber cool. Only "TPU for AMS" may use the AMS |
+| H2S | Good | External feed, chamber heat off. Only "TPU for AMS" may use the AMS |
 
 ## Starting settings
 

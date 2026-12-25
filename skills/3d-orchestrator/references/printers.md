@@ -14,6 +14,7 @@ Use this page to load the right printer skill, and to compare printers. It holds
 | A1 mini | `a1-mini-expert` | Open, moving bed | 1 | 180 180 180 |
 | A2L | `a2l-expert` | Open, large moving bed | 1 | 330 320 325 |
 | X1C | `x1c-expert` | Enclosed, no heater | 1 | 256 256 250, minus a front-left corner |
+| H2S | `h2s-expert` | Enclosed, 65 °C heated chamber, 350 °C nozzle | 1 | 340 320 340 |
 
 If the printer is not listed, say that there is no skill for it. Take its limits from the maker's page, label them "official" with the link, and use the closest printer in the table only for general advice.
 
@@ -23,7 +24,7 @@ Hotends fit only inside a family, whatever the thread or size looks like.
 
 | Family | Printers here |
 |---|---|
-| H2, P2S and X2D | X2D, P2S |
+| H2, P2S and X2D | X2D, P2S, H2S |
 | H3 and P3 | P3C |
 | P1 and X1 | P1S, X1C |
 | A series | A1, A1 mini, A2L |
@@ -38,6 +39,8 @@ Use this when the user owns more than one printer, or asks which to buy.
 | Small ABS or ASA parts | An enclosed body |
 | Clean flat undersides | Two nozzles or a tool changer |
 | Three or more colours with little waste | A tool changer |
+| PPS, or filament that needs more than 300 °C | A 350 °C nozzle and a heated chamber |
+| Parts over 256 mm | An A2L for PLA and PETG, an H series printer for the rest |
 | Fibre-filled filament | Hardened hotend and gears as standard |
 | Soft TPU | A short, direct feed path |
 | Tall, thin parts | A printer whose bed does not move front to back |

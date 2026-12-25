@@ -64,6 +64,17 @@ Options for each printer are in its `nozzles-and-upgrades` reference.
 - Clearances proven with one nozzle are not proven with another. Repeat the fit test after changing size.
 - Speed: line width × layer height × speed must stay under the filament's maximum flow. A larger nozzle on a standard hotend may already be at the limit.
 
+## Two nozzle sizes in one print
+
+Possible on the H2D, P3C and H3C with Bambu Studio 2.9.2 or later, in its multi-diameter mode. Bambu plans it for the X2D and H2C.
+
+- **Worth it when** the fine details sit in a small area of a large body: a label on a box, a dial in a case. If both sizes work over the full height, the changes eat the time saved.
+- **Assign areas by hand:** by filament, by painting, or with a modifier. The model does not need to be split.
+- **Each size needs its own spool.** One colour at two sizes means two spools of that colour.
+- **Layer heights are linked:** set height × nozzle ÷ 0.4. At 0.12 mm set, a 0.2 mm nozzle prints 0.06 and a 0.6 mm nozzle 0.18. Set the first layer equal to the normal layer to keep the ratio.
+- Inspect the preview where the areas meet, above all on slopes, and the gap under supports. Test the joint on a small piece.
+- Changes of filament at a layer do not work in this mode. Use a height range modifier.
+
 ## When a different nozzle or upgrade would help
 
 Design for the present setup first. Mention a change once, only if it clearly improves this part, with the gain and the cost:
@@ -74,5 +85,6 @@ Never require a purchase silently. If the part depends on it, for example fibre 
 
 ## Sources
 
+- [Bambu's mixed nozzle size guide](https://wiki.bambulab.com/en/h3c/manual/mixed-nozzle-size-printing), [Bambu Studio 2.9.2](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-9-2)
 - [Layer height ranges](https://nozzleschool.com/blog/nozzle-sizes-explained/), [nozzle sizes and Bambu's advice](https://filamentfinders.com/guides/nozzle-sizes-explained/), [0.4 mm range on the P1S](https://bambuhub.net/printers/p1s)
 - Wall, letter and corner sizes are calculated from typical line widths. Treat them as starting points.

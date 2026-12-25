@@ -26,7 +26,7 @@ High flow pays off on large, simple parts, which is what this printer is for. Sm
 **Trap:** Bambu does not recommend the 0.4 mm high-flow nozzle for fibre-filled filament, although it is hardened. For fibre use 0.6 mm.
 
 - **Two ways to equip it.** A matching pair suits two materials or colours at the same detail. Two different sizes, for example 0.2 or 0.4 with 0.6 mm, suit fine details on a fast body.
-- Mixed sizes need Bambu Studio 2.9.2 or later. Earlier versions slice for one size on both sides. Design for it by making the detailed areas separate bodies, and keep to a matching pair for tight schedules until it is proven on the user's printer.
+- Mixed sizes need Bambu Studio 2.9.2 or later. Earlier versions slice for one size on both sides. The rules and layer heights are in the `product-designer` setup reference. Keep to a matching pair for tight schedules until it is proven on the user's printer.
 - For a matching pair, Bambu's store also asks for the same flow type on both sides.
 - After a change: set both sides, then run nozzle offset and flow calibration.
 

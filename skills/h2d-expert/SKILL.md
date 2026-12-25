@@ -28,7 +28,7 @@ Safe design size: 290 × 305 × 305 mm with both nozzles, 310 × 305 × 310 mm w
 ## The two nozzles
 
 - They are identical, and hotends can be exchanged between sides. The left one lifts, the right one is fixed.
-- **Mixed nozzle sizes work in one print**, from Bambu Studio 2.9.2 (24 November 2026), also with a Filament Track Switch. Give the small nozzle the details and the large one the body, each with its own layer height. It is a new feature: test a small piece first.
+- **Mixed nozzle sizes work in one print**, from Bambu Studio 2.9.2 (24 November 2026), also with a Filament Track Switch. The rules and layer heights are in the `product-designer` setup reference. It is still being refined, and the size of supports and prime tower can differ from the preview: test a small piece first.
 - Put the most used material on the right: the left lifting mechanism then wears less.
 - One extruder motor serves both, so they take turns. The idle nozzle can ooze: keep the prime tower for precise parts.
 

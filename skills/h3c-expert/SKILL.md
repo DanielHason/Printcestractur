@@ -47,14 +47,17 @@ Combine only materials that bond, or lock them together with undercuts. When mat
 | TPU 95A and softer | Bypass feed, straight to the tool |
 | 2.85 mm TPU, down to 75A | Bypass to the 2.85 mm tool. That tool takes soft filament only |
 
+- **Only TPU goes through the bypass.** Bambu warns that other filament is likely to slip out of the hotend there. For fibre, use the external spool feed.
+- For multi-colour TPU, avoid slot 6 where possible.
 - Changing a spool is manual: unload on the screen, then pull the filament out by hand. There is no rewind.
-- Two of the nine slots (6 and 8) dry, together, up to 85 °C. Both spools must accept the same temperature. For more wet materials, dry outside first.
+- Two of the nine slots (6 and 8) dry, together, up to 85 °C. Both spools must accept the same temperature. Keep the dry box covers closed while drying. For more wet materials, dry outside first.
 
 ## Chamber and cooling
 
 Bambu's own profiles use a 60 °C chamber for ABS, ASA, PC and fibre-filled nylon, and 65 °C for PPS-CF. Heating the large chamber takes time. For large parts let it soak for 15–30 minutes after reaching temperature. Let the closed chamber cool below 50 °C before opening the door.
 
 - PLA, PETG and TPU: no chamber heat, and let warm air out. One review had soft TPU jam next to ASA in a heated chamber, so test that pair first.
+- PLA may stay loaded in idle tools during a hot print. Do not start PLA right after one: wait until the chamber has cooled, or it clogs.
 - An open door pauses the print by default.
 
 ## TPU
@@ -67,7 +70,7 @@ General goals, walls and first layer are in the `x2d-expert` slicing reference. 
 
 - **Keep the prime tower.** It rebuilds pressure in each tool. Waste is small per change but adds up: about 200 g over 4,000 changes in one test.
 - Group colours by height where the design allows: changes per layer cost more time than anything else.
-- Set each tool's nozzle size in Bambu Studio to match what is fitted. Use layer heights that suit both sizes.
+- Set each tool's nozzle size in Bambu Studio to match what is fitted. Layer heights follow a fixed ratio between sizes.
 - After any hotend or tool change, run nozzle offset calibration and a small alignment test.
 - With one colour, expect about the speed of an H2 printer: flow is the limit, not travel speed.
 
@@ -84,6 +87,7 @@ Every nozzle and upgrade option: [references/nozzles-and-upgrades.md](references
 
 ## Sources
 
+- [Bambu H3C FAQ](https://wiki.bambulab.com/en/h3c/manual/faq), [mixed nozzle sizes](https://wiki.bambulab.com/en/h3c/manual/mixed-nozzle-size-printing)
 - [Bambu H3C specification](https://bambulab.com/en-us/h3c/specs), [buying guide](https://bambulab.com/en/support/buying-guide/bambu-lab-h3c), [feeding rules in the user guide](https://manuals.plus/bambu-lab/h3c-3d-printer-manual)
 - [Specs and limits](https://bambuhub.net/printers/h3c), [independent long test](https://www.cnckitchen.com/blog/bambu-lab-h3c-review), [review](https://www.tomshardware.com/3d-printing/bambu-lab-h3c-3d-printer-review)
 - Last checked 26 December 2026. Soak times and safe design sizes are practice, not specification.

@@ -43,7 +43,7 @@ Use this when the user owns more than one printer, or asks which to buy.
 | Small ABS or ASA parts | An enclosed body |
 | Clean flat undersides | Two nozzles or a tool changer |
 | Three or more colours with little waste | A tool changer, or the H2C |
-| Different nozzle sizes in one print | A tool changer: P3C or H3C |
+| Different nozzle sizes in one print | A P3C or H3C, or an H2D for two sizes |
 | Many materials with chamber heat | An H3C or H2C |
 | PPS, or filament that needs more than 300 °C | A 350 °C nozzle and a heated chamber |
 | Parts over 256 mm | An A2L for PLA and PETG, an H series printer for the rest |

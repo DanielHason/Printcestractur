@@ -39,7 +39,7 @@ Bambu's own profiles use a 60 °C chamber for ABS, ASA, PC and fibre-filled nylo
 
 1. List materials, then colours. Give each one a hotend: up to seven without purging the nozzle.
 2. Put the model's main material on one side and the support interface on the other. This is the fastest pairing.
-3. **All hotends in a print must have the same diameter.** Mixed sizes are not supported in one print, although 0.2 and 0.6 mm hotends come in the box. They are for whole prints at that size.
+3. **All hotends in a print must have the same diameter.** The 0.2 and 0.6 mm hotends in the box are for whole prints at that size. Bambu estimates mixed sizes for February 2027, or March 2027 with a Filament Track Switch: check the release notes.
 4. Count what the user owns. The box has four 0.4 mm induction hotends plus one 0.2 and one 0.6 mm, so five colours at 0.4 mm are possible at once with the left nozzle. Seven need two more.
 5. Colours beyond the hotends purge as on any other printer. Put the rarest colours there.
 6. A small prime tower is still printed. Leave room for it.
@@ -49,11 +49,12 @@ Bambu's own profiles use a 60 °C chamber for ABS, ASA, PC and fibre-filled nylo
 | Material | Side |
 |---|---|
 | PET-CF, PPA-CF, PPS-CF | **Left only**: the induction hotends do not support them |
-| TPU 85A | Right, with a 0.6 mm hotend, by Bambu's guide |
-| TPU 90A and 95A HF | See Bambu's current guide for the side; support has changed with firmware |
+| TPU 85A | **Right only**, standard 0.6 or 0.8 mm hotend. It clogs the left one |
+| TPU 90A and 95A HF | Either side, standard 0.4 mm or larger |
+| Soft TPU with a rigid material | TPU right, rigid left. The rack alone cannot mix them, because TPU cannot be unloaded automatically |
 | Everything else | Either side |
 
-Reports of TPU trouble on the H2C are frequent. Check the firmware notes, use 0.6 mm, print 30–50% slower, and test before a long job. Per-material ratings are in each filament skill.
+Some shops list 85A as unsupported; the table follows Bambu's guide. Reports of TPU trouble on the H2C are frequent. Use current firmware and 0.6 mm, print 30–50% slower, and test before a long job. Per-material ratings are in each filament skill.
 
 ## AMS
 
@@ -74,11 +75,11 @@ Reports of TPU trouble on the H2C are frequent. Check the firmware notes, use 0.
 |---|---|
 | Two materials, or model plus support | H2D: simpler, same result |
 | Largest single part | H2S |
-| Fast colour changes, mixed nozzle sizes, soft TPU | H3C |
+| Fast colour changes, mixed nozzle sizes today, soft TPU | H3C |
 | Many colours up to 256 mm | P3C |
 
 ## Sources
 
 - [H2C buying guide with specification](https://bambulab.com/en-us/support/buying-guide?page=3), [H2C user manual](https://csm.bblcdn.com/hub/eff78da43720461787dc8bbe5fa0372d.pdf), [specs, hotends and AMS](https://bambuhub.net/printers/h2c), [volumes per mode](https://www.envirolaser3d.com/blogs/news-and-insights/bambu-lab-h2c-vs-h2d)
-- [Mixed sizes and comparison with the H3C](https://eolasprints.com/en-de/blogs/advanced-3d-printing/bambu-lab-h2c-vs-h3c), [induction hotend limits](https://ultimate3dprintingstore.com/products/bambu-lab-induction-hotend-h2c), [independent review](https://www.tomshardware.com/3d-printing/bambu-lab-h2c-review), [H2 air system](https://wiki.bambulab.com/en/h2/manual/cooling-fan-system)
+- [Side rules per filament](https://wiki.bambulab.com/en/h2c/h2c-filament-printing-guide), [TPU sides and nozzles](https://wiki.bambulab.com/en/h2/h2d-tpu-printing-guide), [mixed-size dates](https://3dbite.com/mixed-nozzle-sizes-coming-to-bambu-h2d-h2c-x2d/), [comparison with the H3C](https://eolasprints.com/en-de/blogs/advanced-3d-printing/bambu-lab-h2c-vs-h3c), [induction hotend limits](https://ultimate3dprintingstore.com/products/bambu-lab-induction-hotend-h2c), [independent review](https://www.tomshardware.com/3d-printing/bambu-lab-h2c-review), [H2 air system](https://wiki.bambulab.com/en/h2/manual/cooling-fan-system)
 - Last checked 26 December 2026. Soak times and safe design sizes are practice, not specification.

@@ -33,7 +33,7 @@ Rubber-like, almost unbreakable and excellent at layer bonding. Moisture and fee
 | A2L | Good | External spool. Dry 90A printed well in an independent test |
 | X1C | Good | External spool, keep the chamber cool. Only "TPU for AMS" may use the AMS |
 | H2S | Good | External feed, chamber heat off. Only "TPU for AMS" may use the AMS |
-| H2C | Fair | Known trouble spot: current firmware, 0.6 mm, slow. 85A on the right side only |
+| H2C | Fair | Known trouble spot: current firmware, 0.6 mm, slow. 85A on the right only; with a rigid partner, TPU right and partner left |
 | H2D | Good | On the right with a rigid partner; 85A on the right only. 0.6 mm preferred, external feed |
 | H3C | Ideal | 75A on the 2.85 mm tool, 1.75 mm grades through the bypass. No hot chamber |
 
@@ -101,7 +101,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 ## Sources
 
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [X2D filament compatibility](https://filamentpicks.com/bambu-x2d-filament-compatibility/)
 - [P3C buyer's guide](https://eolasprints.com/en-us/blogs/advanced-3d-printing/bambu-lab-p3c-buyers-guide)

@@ -25,19 +25,21 @@ High flow pays off on large, simple parts, which is what this printer is for. Sm
 
 **Trap:** Bambu does not recommend the 0.4 mm high-flow nozzle for fibre-filled filament, although it is hardened. For fibre use 0.6 mm.
 
-- **Buy pairs.** A two-nozzle print needs the same size, and Bambu also asks for the same flow type on both sides.
-- Mixed sizes: Bambu has announced them for the H2D. OrcaSlicer 2.5 offers them without Bambu's support. Do not design for it unless the user already prints that way.
+- **Two ways to equip it.** A matching pair suits two materials or colours at the same detail. Two different sizes, for example 0.2 or 0.4 with 0.6 mm, suit fine details on a fast body.
+- Mixed sizes need Bambu Studio 2.9.2 or later. Earlier versions slice for one size on both sides. Design for it by making the detailed areas separate bodies, and keep to a matching pair for tight schedules until it is proven on the user's printer.
+- For a matching pair, Bambu's store also asks for the same flow type on both sides.
 - After a change: set both sides, then run nozzle offset and flow calibration.
 
 ## TPU options
 
 | Option | Good for | Limits |
 |---|---|---|
-| Standard 0.6 mm hotend | 85A to 95A | 85A on the right only |
+| Standard 0.6 or 0.8 mm hotend | 85A to 95A | 85A on the right only |
+| Standard 0.4 mm hotend | 90A and 95A | Not for 85A |
 | TPU Feed Assist Module | Soft TPU from an external source | Mount it on the right to keep two-nozzle printing. Housing is self-printed |
 | H2D TPU High-Flow Kit | Frequent soft TPU | **Flexible filament only**, right side only, no cutter, so no automatic filament change there. Fits the H2D and H2D Pro only |
 
-The normal high-flow hotend is not a TPU hotend, despite the similar name.
+The normal high-flow hotend is a different part. Bambu accepts it for TPU 95A HF, and advises against it for 90A and 85A.
 
 ## Upgrades
 
@@ -56,7 +58,7 @@ Plates are 350 × 320 mm, textured or smooth PEI from Bambu. Plates for the H2C,
 
 ## Worth it?
 
-1. A pair of 0.6 mm hardened hotends for functional parts
+1. A 0.6 mm hardened hotend for functional parts: one to pair with the 0.4 mm, two for two-material parts at 0.6 mm
 2. AMS HT or a real dryer, if nylon, PC or soluble support is planned
 3. Filament Track Switch, if one AMS must serve both sides
 4. The TPU kit only for frequent soft TPU, since it blocks the right side for everything else
@@ -64,5 +66,5 @@ Plates are 350 × 320 mm, textured or smooth PEI from Bambu. Plates for the H2C,
 ## Sources
 
 - [nozzle guide by printer](https://makerparts3d.com/blogs/resources/bambu-lab-nozzle-guide), [standard and high-flow hotends](https://www.createeducation.com/marketplace/bambu-hotend-h2-p2s-x2d/), [flow figures](https://shop3duniverse.com/products/bambu-lab-high-flow-hotend-h2-p2s-series), [tungsten carbide](https://us.store.bambulab.com/products/tungsten-carbide-nozzle-h2-p2s), [Bambu fibre guide](https://wiki.bambulab.com/en/filament/petcf_ppacf)
-- [TPU High-Flow Kit](https://wiki.bambulab.com/en/h2d/manual/tpu-high-flow-hotend), [TPU per nozzle](https://www.goodprints3d.com/blogs/3d/is-the-bambu-lab-h2d-good-for-tpu-or-should-you-buy-a-different-printer), [H2 series upgrades](https://printer-hub.com/posts/bambu-lab-h2-series-best-mods), [pairing note](https://asia.store.bambulab.com/collections/bambu-hotends/products/bambu-high-flow-hotend-h2d), [parts compatibility](https://makerparts3d.com/blogs/resources/bambu-lab-series-parts-compatibility-guide), [Bambu H2D specification](https://bambulab.com/en-us/h2d/tech-specs)
+- [TPU High-Flow Kit](https://wiki.bambulab.com/en/h2d/manual/tpu-high-flow-hotend), [TPU sides and nozzles](https://wiki.bambulab.com/en/h2/h2d-tpu-printing-guide), [mixed sizes](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-9-2), [H2 series upgrades](https://printer-hub.com/posts/bambu-lab-h2-series-best-mods), [pairing note](https://asia.store.bambulab.com/collections/bambu-hotends/products/bambu-high-flow-hotend-h2d), [parts compatibility](https://makerparts3d.com/blogs/resources/bambu-lab-series-parts-compatibility-guide), [Bambu H2D specification](https://bambulab.com/en-us/h2d/tech-specs)
 - Last checked 26 December 2026. Accessories change often: confirm fit and stock on the maker's store before buying. "Worth it" is judgement, not specification.

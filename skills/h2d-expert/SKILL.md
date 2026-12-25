@@ -28,7 +28,7 @@ Safe design size: 290 × 305 × 305 mm with both nozzles, 310 × 305 × 310 mm w
 ## The two nozzles
 
 - They are identical, and hotends can be exchanged between sides. The left one lifts, the right one is fixed.
-- **Same size on both sides** in one print. Mixed sizes are announced by Bambu but not yet available there.
+- **Mixed nozzle sizes work in one print**, from Bambu Studio 2.9.2 (24 November 2026), also with a Filament Track Switch. Give the small nozzle the details and the large one the body, each with its own layer height. It is a new feature: test a small piece first.
 - Put the most used material on the right: the left lifting mechanism then wears less.
 - One extruder motor serves both, so they take turns. The idle nozzle can ooze: keep the prime tower for precise parts.
 
@@ -62,7 +62,7 @@ Per-material ratings and pairs are in the filament skills.
 ## AMS
 
 - AMS 2 Pro and AMS HT, up to 25 colours. AMS lite does not work.
-- Each AMS normally serves one side. A Filament Track Switch, supported from firmware 01.04.00.00, lets any slot reach either nozzle.
+- Each AMS normally serves one side. A Filament Track Switch, supported from firmware 01.04.00.00 (H2D Pro: 01.03.00.00), lets any slot reach either nozzle.
 - Fibre-filled PET, PPA, PPS and PA6-CF do not go through an AMS: external dry feed.
 
 ## Slicing, nozzles and upkeep
@@ -79,12 +79,13 @@ Per-material ratings and pairs are in the filament skills.
 | Two materials up to about 235 mm | X2D |
 | One material, largest part | H2S |
 | Three to seven materials with engineering heat | H2C |
-| Many fast changes, mixed nozzle sizes, very soft TPU | H3C |
+| Many fast changes, more than two nozzle sizes, very soft TPU | H3C |
 
 The H2D Pro is the same machine for businesses, with tungsten carbide nozzles, Ethernet and network security options.
 
 ## Sources
 
+- [Firmware status by printer](https://bambuhub.net/bambu-firmware-tracker)
 - [Bambu H2D specification](https://bambulab.com/en-us/h2d/tech-specs), [350 mm parts with two nozzles](https://wiki.bambulab.com/en/h2/print-350mm-model-dual-nozzle), [firmware history](https://wiki.bambulab.com/en/h2d/manual/h2d-firmware-release-history), [H2D user manual](https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf), [H2 air system](https://wiki.bambulab.com/en/h2/manual/cooling-fan-system)
-- [Specs, chamber targets and side rules](https://bambuhub.net/printers/h2d), [independent review](https://www.tomshardware.com/3d-printing/bambu-lab-h2d-review), [volumes explained](https://www.cnckitchen.com/blog/i-tested-the-bambu-lab-h2d-and-its-more-than-i-expected), [mixed-size plans](https://3dbite.com/mixed-nozzle-sizes-coming-to-bambu-h2d-h2c-x2d/)
+- [Specs, chamber targets and side rules](https://bambuhub.net/printers/h2d), [independent review](https://www.tomshardware.com/3d-printing/bambu-lab-h2d-review), [volumes explained](https://www.cnckitchen.com/blog/i-tested-the-bambu-lab-h2d-and-its-more-than-i-expected), [mixed sizes in Bambu Studio 2.9.2](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-2-9-2), [TPU sides and nozzles](https://wiki.bambulab.com/en/h2/h2d-tpu-printing-guide)
 - Last checked 26 December 2026. Soak times and safe design sizes are practice, not specification.

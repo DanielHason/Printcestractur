@@ -100,7 +100,7 @@ Each catalogue shows its snapshot date. Before someone buys, confirm the colour,
 
 - [H3C specification](https://bambulab.com/en/h3c/specs)
 - [Bambu fibre guide: PET-CF, PPA-CF, PPS-CF](https://wiki.bambulab.com/en/filament/petcf_ppacf), [PPS-CF data](https://www.print3dindex.com/materials/bambu-lab-pps-cf), [Bambu PPS-CF data sheet](https://wiki.bambulab.com/filament-acc/absgf-pa6gf/26f4f40359484040a8660c9150a90fc0.pdf)
-- P1S and P2S ratings: sources in `p1s-expert` and `p2s-expert`
+- Printer ratings: sources in each printer skill
 - [Bambu Lab filament guide](https://wiki.bambulab.com/en/general/filament-guide-material-table)
 - [Bambu filament comparison](https://3dp6.com/materials/bambu-lab-filament-comparison)
 - [X2D specs and materials](https://printerpick.cc/printers/bambu-lab-x2d)

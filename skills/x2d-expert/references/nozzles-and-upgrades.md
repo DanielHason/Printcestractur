@@ -11,7 +11,7 @@ What each nozzle size means for the design is in the `product-designer` setup re
 | High flow | 0.4, 0.6, 0.8 mm | Hardened steel | No 0.2 mm version |
 | Tungsten carbide | 0.4, 0.6, 0.8 mm, standard and high flow | Tungsten carbide | Longest life; for constant fibre use |
 
-They fit both sides of the X2D, and are shared with the P2S and the H2D and H2S. Hotends from the P1S, X1C and A1 do not fit.
+They fit both sides of the X2D, and are shared with the P2S, H2D, H2S and the left side of the H2C. Hotends from the P1S, X1C and A1 do not fit.
 
 Bambu's maximum flow figures for this family, in mm³/s:
 
@@ -31,7 +31,7 @@ These hotends are rated to 350 °C, but the printer still stops at 300 °C. A be
 
 - **Same size on both sides.** Bambu Studio supports a two-nozzle print only with matching diameters. For the related H2D, Bambu also asks for the same flow type, so plan matching pairs.
 - **Changing to 0.6 mm means two hotends** if the job uses both sides. Ask how many the user owns.
-- **Mixed sizes are coming, not here.** Bambu estimated February 2027, or March 2027 with a Filament Track Switch. OrcaSlicer 2.5 already allows it without Bambu's support, and early users reported wipe-tower and calibration problems. Do not base a design on it unless the user already prints that way.
+- **Mixed sizes are coming, not here.** The H2D got them in Bambu Studio 2.9.2. For the X2D Bambu estimated February 2027, or March 2027 with a Filament Track Switch. OrcaSlicer 2.5 already allows it without Bambu's support, and early users reported wipe-tower and calibration problems. Do not base a design on it unless the user already prints that way.
 - **PET-CF and PPA-CF:** main nozzle only.
 - After any change: set size and flow type on the printer and in the slicer, then recalibrate flow.
 

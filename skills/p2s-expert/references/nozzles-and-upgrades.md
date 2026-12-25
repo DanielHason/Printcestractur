@@ -11,7 +11,7 @@ What each nozzle size means for the design is in the `product-designer` setup re
 | High flow | 0.4, 0.6, 0.8 mm | Hardened steel | No 0.2 mm version |
 | Tungsten carbide | 0.4, 0.6, 0.8 mm, standard and high flow | Tungsten carbide | Longest life; for constant fibre use |
 
-The P2S shares this family with the X2D, H2D and H2S. Hotends from the P1S, X1C and A1 do not fit. The clip-in hotend makes size changes quick, so a second size is practical here.
+The P2S shares this family with the X2D, H2D, H2S and the left side of the H2C. Hotends from the P1S, X1C and A1 do not fit. The clip-in hotend makes size changes quick, so a second size is practical here.
 
 Bambu's maximum flow figures for this family, in mm³/s:
 

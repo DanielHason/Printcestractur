@@ -25,7 +25,7 @@ What each nozzle size means for the design is in the `product-designer` setup re
 - Each induction hotend has a chip that stores its filament. Third-party copies may be refused.
 - 0.4 mm high flow is not recommended for fibre-filled filament. Keep a standard hardened one for PLA-CF and PETG-CF.
 - Tungsten carbide hotends work on the left side only.
-- The sides and all active hotends must match in size for one print.
+- The sides and all active hotends must match in size for one print, until Bambu's update planned for early 2027.
 
 ## Upgrades
 
@@ -46,9 +46,9 @@ What each nozzle size means for the design is in the `product-designer` setup re
 ## Worth it?
 
 1. Two more 0.4 mm induction hotends, if six or seven colours are the reason for buying the printer
-2. 0.6 mm for functional multi-material parts: count how many are needed, because sizes cannot be mixed
+2. 0.6 mm for functional multi-material parts: count how many are needed, because sizes cannot be mixed yet
 3. AMS HT for the left side, if engineering filament is planned
-4. Do not buy: a mixed set of sizes expecting to use them in one print
+4. Do not buy a mixed set of sizes for one print before that update is out
 
 ## Sources
 

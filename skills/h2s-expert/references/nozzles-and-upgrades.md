@@ -25,6 +25,8 @@ High flow pays off on large, simple parts, which is what this printer is for. Sm
 
 **Trap:** Bambu does not recommend the 0.4 mm high-flow nozzle for fibre-filled filament, although it is hardened. For fibre use 0.6 mm.
 
+Firmware 01.03.00.00 also added support for E3D's high-flow hotend. Confirm the H2S version on the store page before buying.
+
 After a change: seat the clip fully, set size and flow type, and recalibrate. A clip that is not closed causes homing faults and scraping.
 
 ## Upgrades
@@ -53,6 +55,7 @@ Plates are 350 × 320 mm, textured or smooth PEI from Bambu. Plates for 256 mm p
 
 ## Sources
 
+- [Firmware status by printer](https://bambuhub.net/bambu-firmware-tracker)
 - [nozzle guide by printer](https://makerparts3d.com/blogs/resources/bambu-lab-nozzle-guide), [standard and high-flow hotends](https://www.createeducation.com/marketplace/bambu-hotend-h2-p2s-x2d/), [flow figures](https://shop3duniverse.com/products/bambu-lab-high-flow-hotend-h2-p2s-series), [tungsten carbide](https://us.store.bambulab.com/products/tungsten-carbide-nozzle-h2-p2s), [Bambu fibre guide](https://wiki.bambulab.com/en/filament/petcf_ppacf)
 - [H2 series upgrades](https://printer-hub.com/posts/bambu-lab-h2-series-best-mods), [Bambu H2S FAQ](https://wiki.bambulab.com/en/h2/manual/h2s-faq), [H2S laser upgrade](https://wiki.bambulab.com/en/h2s/manual/laser-upgrade-kit), [Vortek kit limits](https://us.store.bambulab.com/products/vortek-upgrade-kit), [parts compatibility](https://makerparts3d.com/blogs/resources/bambu-lab-series-parts-compatibility-guide)
 - Last checked 26 December 2026. Accessories change often: confirm fit and stock on the maker's store before buying. "Worth it" is judgement, not specification.

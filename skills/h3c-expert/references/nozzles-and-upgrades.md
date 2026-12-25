@@ -13,7 +13,8 @@ What each nozzle size means for the design is in the `product-designer` setup re
 - Rated to 350 °C. Shared with the P3C, which limits them to 300 °C. No other printer uses this family.
 - The nozzle is part of the hotend. Replace the hotend: three screws, tool cold.
 - 1.75 mm and 2.85 mm hotends and tools cannot be mixed. To change filament diameter, change the whole tool.
-- Every one is hardened steel, so fibre is safe for the nozzle itself. Use 0.6 mm where possible. On Bambu's other hotends 0.4 mm high flow is not recommended for fibre: assume the same here until Bambu's table says otherwise.
+- Tungsten carbide hotends for this printer were in beta firmware in December 2026. Check their status before buying.
+- Today's hotends are all hardened steel, so fibre is safe for the nozzle itself. Use 0.6 mm where possible. On Bambu's other hotends 0.4 mm high flow is not recommended for fibre: assume the same here until Bambu's table says otherwise.
 
 Bambu's maximum flow:
 
@@ -59,5 +60,6 @@ Sizes, and standard with high flow, can be mixed in one print. Two useful starti
 
 ## Sources
 
+- [Firmware status by printer](https://bambuhub.net/bambu-firmware-tracker)
 - [High-flow hotends and flow](https://us.store.bambulab.com/products/bambu-high-flow-hotend-h3c-p3c), [standard hotends](https://us.store.bambulab.com/products/bambu-hotend-h3c-p3c), [H3C FAQ](https://wiki.bambulab.com/en/h3c/manual/faq), [Bambu H3C specification](https://bambulab.com/en-us/h3c/specs), [plates, buffer and tools](https://bambuhub.net/printers/h3c), [CraftTools](https://www.matterhackers.com/store/l/bambu-lab-h3c-tool-changer-3d-printer/sk/M3DCK08X), [P3C temperature limit](https://3dprintscout.com/product/bambu-lab-bambu-high-flow-hotend-h3c)
 - Last checked 26 December 2026. Accessories change often: confirm fit and stock on the maker's store before buying. "Worth it" is judgement, not specification.

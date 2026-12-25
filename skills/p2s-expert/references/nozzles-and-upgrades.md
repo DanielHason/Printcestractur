@@ -27,7 +27,7 @@ High flow pays off on large, simple parts. Small or detailed parts are limited b
 
 These hotends are rated to 350 °C, but the printer still stops at 300 °C. A better nozzle does not unlock PPS.
 
-E3D's ObXiDian 500 is sold by third parties for this family. Treat it as an unofficial option and check the profile.
+E3D's ObXiDian 500 is sold by third parties for this family. P2S firmware 01.03.00.00 added support for E3D's high-flow hotend. Confirm the P2S version and the slicer profile before buying.
 
 After a change: set size and flow type on the printer and in the slicer, then run flow calibration.
 
@@ -54,6 +54,7 @@ No upgrade adds a heated chamber. For large ABS, PC or nylon parts, split the de
 
 ## Sources
 
+- [Firmware status by printer](https://bambuhub.net/bambu-firmware-tracker)
 - [nozzle guide by printer](https://makerparts3d.com/blogs/resources/bambu-lab-nozzle-guide), [standard and high-flow hotends](https://www.createeducation.com/marketplace/bambu-hotend-h2-p2s-x2d/), [flow figures](https://shop3duniverse.com/products/bambu-lab-high-flow-hotend-h2-p2s-series), [tungsten carbide](https://us.store.bambulab.com/products/tungsten-carbide-nozzle-h2-p2s), [fibre limits per nozzle](https://filamentfinders.com/guides/nozzle-sizes-explained/)
 - [P2S hotend options](https://bambureviews.com/posts/bambu-lab-p2s-specs/), [third-party hotend](https://www.dekoelectronics.com/en/blogs/inspirations/best-nozzle-for-bambu-lab-p2s-and-x2d), [P2S accessories](https://us.store.bambulab.com/collections/accessories-for-p2s), [fans](https://wiki.bambulab.com/en/filament-acc/acc/fans), [exhaust kit](https://us.store.bambulab.com/products/external-exhaust-fan-kit-p2s), [TPU module](https://www.3djake.com/bambu-lab/tpu-feed-assist-module)
 - Last checked 25 December 2026. Accessories change often: confirm fit and stock on the maker's store before buying. "Worth it" is judgement, not specification.

@@ -25,6 +25,21 @@ def tracked():
         return [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and "__pycache__" not in p.parts]
 
 
+def png_extras(data):
+    """Names of PNG parts that are not picture data. Photos can carry place, date and device there."""
+    if data[:8] != b"\x89PNG\r\n\x1a\n":
+        return {"not a PNG file"}
+    keep = {"IHDR", "PLTE", "IDAT", "IEND", "tRNS", "bKGD", "gAMA", "cHRM", "sRGB", "pHYs", "sBIT"}
+    names, i, last = set(), 8, ""
+    while i + 12 <= len(data) and last != "IEND":
+        last = data[i + 4:i + 8].decode("latin-1")
+        names.add(last)
+        i += 12 + int.from_bytes(data[i:i + 4], "big")
+    if last != "IEND" or i != len(data):
+        names.add("data after the picture")
+    return names - keep
+
+
 PRIVATE = {
     "email address": r"[\w.+-]+@[\w-]+\.[a-z]{2,}",
     "home folder path": r"(/Users/|/home/|C:\\Users\\)\w+",
@@ -35,6 +50,11 @@ files = tracked()
 links = set()
 for f in files:
     rel = f.relative_to(ROOT)
+    if f.suffix == ".png":
+        hidden = png_extras(f.read_bytes())
+        if hidden:
+            errors.append(f"{rel}: remove hidden data from the picture ({', '.join(sorted(hidden))})")
+        continue
     try:
         text = f.read_text(encoding="utf-8")
     except UnicodeDecodeError:

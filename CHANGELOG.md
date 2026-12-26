@@ -2,6 +2,11 @@
 
 This project uses [semantic versioning](https://semver.org).
 
+## Unreleased
+
+- Plugin icon
+- GitHub check now includes the plugin directory rules
+
 ## 1.2.1 - 2026-12-26
 
 - `/3d-setup`: first-time setup that asks about the printer and creates the second brain, with nothing to copy by hand

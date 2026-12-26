@@ -6,18 +6,14 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      # Plain git instead of actions/checkout, which could not fetch this SHA-256 repository
-      - name: Get the code
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh auth setup-git
-          git clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
-          git fetch --quiet origin "$GITHUB_REF"
-          git checkout --quiet FETCH_HEAD
+      # Version 6.0.3 or later is needed for this SHA-256 repository
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install numpy scipy
       - run: python3 scripts/check_repo.py
       - run: python3 tests/test_scripts.py
+      - run: npm install --global @anthropic-ai/claude-code
+      - name: Plugin directory checks
+        run: claude plugin validate . --profile directory --strict

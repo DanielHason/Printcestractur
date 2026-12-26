@@ -1,5 +1,5 @@
 ---
-name: fusion-expert
+name: "fusion-expert"
 description: "Professional Autodesk Fusion modelling for 3D printing - parametric models, joints, tolerances, motion and clash checks, exports, and driving Fusion through its connector or Python API. Use whenever a model is created, changed, fixed, measured or exported in Fusion, or when a Fusion script, sketch, fillet or parameter fails."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: p3c-expert
+name: "p3c-expert"
 description: "Bambu Lab P3C specialist - tool changer planning, multi-colour and multi-material prints, TPU, AMS 3P, build limits, slicing, speed and upkeep. Use for any question or job on a P3C, for multi-colour or mixed-material planning on a tool changer, for comparing the P3C with the X2D, and when someone is deciding whether to buy one."
 ---
 

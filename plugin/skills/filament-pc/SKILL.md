@@ -1,5 +1,5 @@
 ---
-name: filament-pc
+name: "filament-pc"
 description: "Polycarbonate and its blends - PC, PC Blend, PolyMax, PC-ABS, PC-PBT, PC-FR and PC-CF. Use whenever someone picks, buys, prints or troubleshoots PC, asks for a PC colour or SKU, or needs a strong, impact-resistant, heat-resistant or flame-retardant part."
 ---
 

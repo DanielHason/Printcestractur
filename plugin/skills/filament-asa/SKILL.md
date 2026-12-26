@@ -1,5 +1,5 @@
 ---
-name: filament-asa
+name: "filament-asa"
 description: "ASA in every form - standard, matte, foaming Aero, ASA-CF and ASA-GF. Use whenever someone picks, buys, prints or troubleshoots ASA, asks for an ASA colour or SKU, or needs outdoor, UV-exposed, automotive or above-the-heated-chamber parts."
 ---
 

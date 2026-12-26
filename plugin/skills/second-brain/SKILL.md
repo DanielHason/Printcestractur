@@ -1,5 +1,5 @@
 ---
-name: second-brain
+name: "second-brain"
 description: "Remembers and recalls everything learned across 3D-printing projects in a private folder on the user's computer - lessons, measurements, project history, QC reports and print results. Use at the start of every 3D design job to recall, at the end to save, and whenever someone says \"remember this\", \"what did we learn\", \"last time\" or reports a print result."
 ---
 

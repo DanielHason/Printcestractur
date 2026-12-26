@@ -1,5 +1,5 @@
 ---
-name: strength-check
+name: "strength-check"
 description: "Load, sag, creep and heat checks for 3D-printed parts, by hand formula, beam by beam or with the optional finite-element tool. Use whenever a part holds weight, clips, hinges, hangs, spans a gap, sits near heat, or someone asks \"will it hold\", \"how thick\", \"how many walls\" or \"will it sag\", and before any load-bearing design goes to QC."
 ---
 

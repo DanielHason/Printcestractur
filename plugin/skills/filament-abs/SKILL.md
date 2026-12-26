@@ -1,5 +1,5 @@
 ---
-name: filament-abs
+name: "filament-abs"
 description: "ABS in every form - standard, ABS+, high-speed, silk, flame-retardant, ABS-GF and ABS-CF. Use whenever someone picks, buys, prints or troubleshoots ABS, asks for an ABS colour or SKU, wants acetone smoothing, or needs a heat-resistant indoor part."
 ---
 

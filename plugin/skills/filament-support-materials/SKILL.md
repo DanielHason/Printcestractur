@@ -1,5 +1,5 @@
 ---
-name: filament-support-materials
+name: "filament-support-materials"
 description: "Support and interface filaments - PVA, BVOH, HIPS, Support for PLA, Support for PLA/PETG, Support for ABS, PolyDissolve, PolySupport, and PLA-PETG pairs. Use whenever someone needs clean overhangs, breakaway or soluble supports, asks what to load in the second nozzle, or has supports fused to the part."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: filament-nylon
+name: "filament-nylon"
 description: "Nylon in every form - PA6, PA12, PA11, CoPA, PAHT, and the carbon- and glass-fibre grades PA6-CF, PA6-GF, PAHT-CF and PA12-CF. Use whenever someone picks, buys, prints or troubleshoots nylon or PA, asks for a nylon SKU, or needs gears, hinges, wear parts or very strong brackets."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: h3c-expert
+name: "h3c-expert"
 description: "Bambu Lab H3C specialist - the large heated nine-tool changer with the Swaptek rack and AMS 3H. Covers tool planning, mixed nozzle sizes in one print, soft TPU on the 2.85 mm tool, engineering plastic, feeding rules, prime tower and time, limits, slicing, maintenance and known issues. Use for any question or job on an H3C, for planning many colours or materials on it, for Bambu Studio settings on it, for comparing it with the P3C or H2C, or when a design must fit the H3C."
 ---
 

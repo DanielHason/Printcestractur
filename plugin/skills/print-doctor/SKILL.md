@@ -1,5 +1,5 @@
 ---
-name: print-doctor
+name: "print-doctor"
 description: "Diagnoses failed or ugly 3D prints from photos, descriptions and settings, and gives the most likely cause with one fix to try first. Use whenever a print warped, strung, cracked, clogged, shifted, sagged, lifted, came out the wrong size, broke or simply looks bad, or someone shares a photo and asks what went wrong."
 ---
 

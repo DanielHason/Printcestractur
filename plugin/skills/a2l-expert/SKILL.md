@@ -1,5 +1,5 @@
 ---
-name: a2l-expert
+name: "a2l-expert"
 description: "Bambu Lab A2L specialist - the large open bed-slinger with a 330 x 320 x 325 mm bed. Covers limits, the 80 °C bed, warping and vibration on big parts, space and table needs, AMS lite plus AMS, cutting and drawing kit, slicing, maintenance and known issues. Use for any question or job on an A2L or A2L Combo, for large PLA or PETG parts on an open printer, for Bambu Studio settings on it, or when a design must fit the A2L."
 ---
 

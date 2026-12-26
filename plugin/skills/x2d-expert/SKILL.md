@@ -1,5 +1,5 @@
 ---
-name: x2d-expert
+name: "x2d-expert"
 description: "Bambu Lab X2D specialist - build limits, two-nozzle printing, chamber heat, AMS, plates, slicing, quality, speed and maintenance. Use for any question or job on an X2D or X2D Combo, for Bambu Studio settings on it, for choosing which nozzle or plate to use, and when a design must fit or be sliced for the X2D."
 ---
 

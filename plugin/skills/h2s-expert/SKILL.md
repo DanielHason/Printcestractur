@@ -1,5 +1,5 @@
 ---
-name: h2s-expert
+name: "h2s-expert"
 description: "Bambu Lab H2S specialist - the large single-nozzle H series printer with a 340 x 320 x 340 mm volume, 350 C nozzle and 65 C heated chamber. Covers limits, airflow and chamber heat, large engineering parts, PPS, AMS, laser and cutting options, slicing, maintenance and known issues. Use for any question or job on an H2S, H2S Combo or H2S Laser, for large ABS, PC, nylon or fibre parts, for Bambu Studio settings on it, or when a design must fit the H2S. For two nozzles see h2d-expert."
 ---
 

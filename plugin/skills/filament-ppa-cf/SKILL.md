@@ -1,5 +1,5 @@
 ---
-name: filament-ppa-cf
+name: "filament-ppa-cf"
 description: "PPA-CF and PPA-GF, the high-temperature nylon family. Use whenever someone picks, buys, prints or troubleshoots PPA, asks which printer can print it, mentions PPS or PPS-CF, or needs the strongest and most heat-resistant part these printers can make."
 ---
 

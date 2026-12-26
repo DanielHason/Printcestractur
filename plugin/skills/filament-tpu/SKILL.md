@@ -1,5 +1,5 @@
 ---
-name: filament-tpu
+name: "filament-tpu"
 description: "TPU and TPE flexible filaments from 75A to 68D - 95A, 95A HF, TPU for AMS, 90A, 85A, foaming and silk grades. Use whenever someone needs a gasket, seal, bumper, grip, foot, strap or phone case, asks which TPU hardness to buy, or has trouble feeding or printing flexible filament."
 ---
 

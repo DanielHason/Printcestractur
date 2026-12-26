@@ -2,6 +2,11 @@
 
 This project uses [semantic versioning](https://semver.org).
 
+## Unreleased
+
+- `/3d-setup`: first-time setup that asks about the printer and creates the second brain, with nothing to copy by hand
+- Shorter quick start in English and Hebrew
+
 ## 1.2.0 - 2026-12-26
 
 - New printer guide: Bambu Lab A1

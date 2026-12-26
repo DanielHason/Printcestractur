@@ -35,6 +35,7 @@ Load a specialist only when its step comes up. Loading them all wastes the user'
 
 | The user wants | Run |
 |---|---|
+| First use, a new printer, or no saved setup | `3d-setup` |
 | A new design, start to finish | `3d-full` |
 | An existing design checked and improved | `3d-qc-cycle` |
 | To confirm fit before a big print | `3d-test-print` |
@@ -69,6 +70,6 @@ Next step:
 ## Working with the user
 
 - Ask only what changes the design and cannot be looked up. Put the questions in one message.
-- If the second-brain folder is not connected, ask for it once at the start, then carry on without it if the user prefers.
+- If there is no saved setup, offer `3d-setup` once, in one line, at the start of a design job. If the user would rather start, carry on and do not ask again.
 - Report results honestly: what was simulated, what was calculated, what was only judged by eye, and what was not tested.
 - Never save, overwrite or delete the user's CAD documents without being asked.

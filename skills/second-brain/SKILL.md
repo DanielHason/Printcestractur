@@ -10,8 +10,7 @@ A plain folder of Markdown files that the user owns, normally called `3D Print B
 ## Find it
 
 1. Look for a connected folder containing `START-HERE.md`.
-2. If it is not connected, ask the user once to connect it, and say why.
-3. If it does not exist, offer to create it from `brain-template/` in this project, or build the same layout:
+2. If it is missing, or the connected folder is empty, run `3d-setup`: it creates the folder's files and asks about the printer. The user never copies a template by hand. The layout:
 
 ```
 START-HERE.md     short index: read this first
@@ -22,7 +21,7 @@ qc-reports/       one file per report
 print-log/        one file per month
 ```
 
-4. If the user declines, continue without it, and offer the lessons as text at the end.
+3. If the user declines, continue without it, and offer the lessons as text at the end.
 
 ## Recall
 

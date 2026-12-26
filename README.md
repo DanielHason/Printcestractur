@@ -14,12 +14,21 @@ In Claude Code:
 
 In the Claude app, and for older versions, see the [quick start](QUICKSTART.md). בעברית: [התחלה מהירה](QUICKSTART.he.md).
 
+## Start here
+
+Open a new chat and type:
+
+> /3d-setup
+
+Claude asks about your printer, nozzles and filaments, and creates your **second brain**: a private folder on your computer where it keeps your setup, measurements and lessons. You connect one folder, and Claude fills it. It takes about three minutes, once.
+
 ## Workflows
 
 Type a command, or just say what you want.
 
 | Command | What it does |
 |---|---|
+| `/3d-setup` | First-time setup: your printer, and a memory for your projects |
 | `/3d-full` | Idea → sizes → design → strength → QC → fixes → print-ready files |
 | `/3d-qc-cycle` | Checks an existing design, fixes it and checks again |
 | `/3d-test-print` | Plans small test pieces before a big print |
@@ -97,7 +106,7 @@ One shared page covers Bambu Studio by version for all of them. Each guide cover
 
 ## Your second brain stays private
 
-Lessons, measurements and project notes live in a folder on your computer. This repository holds only an [empty template](brain-template/START-HERE.md). Please do not commit your own notes here.
+Lessons, measurements and project notes live in a folder on your computer. `/3d-setup` creates it for you, so there is nothing to copy. You can see what it starts with in the [empty template](brain-template/START-HERE.md). Please do not commit your own notes here.
 
 ## Good to know
 

@@ -19,13 +19,21 @@ claude plugin marketplace add DanielHason/Printcestractur
 claude plugin install printcestractur@printcestractur
 ```
 
-## 2. Set up your second brain
+## 2. Set up, once
 
-1. Copy the [`brain-template`](brain-template) folder to your computer, for example to `Documents`.
-2. Rename it `3D Print Brain`.
-3. In the Claude desktop app, connect that folder to your chat.
+Open a **new chat** and type:
 
-You can skip this step. Claude will work, but it will not remember your measurements and lessons between projects.
+> /3d-setup
+
+Claude does the rest with you:
+
+1. **It asks you to add a folder.** Click **+**, then **Add folder**, make a new folder called `3D Print Brain`, and choose it.
+2. **It asks about your printer:** model, nozzles, AMS and filaments. "I don't know" is fine.
+3. **It creates your second brain** in that folder and tells you what it saved.
+
+The second brain is Claude's notebook for your prints. It remembers your setup, your measurements and what worked, so the next project starts smarter. It stays on your computer.
+
+No folder option? Adding one needs the Claude desktop app and a paid plan. Without it everything else still works, but Claude does not remember between projects.
 
 ## 3. Connect Fusion (optional)
 
@@ -37,7 +45,7 @@ Start small:
 
 > /3d-full A wall holder for my digital calipers. PETG on my X2D. They are 236 mm long, 78 mm wide at the jaws and 16 mm thick.
 
-In Claude Code, type `/printcestractur:3d-full`.
+In Claude Code, commands start with the plugin name: `/printcestractur:3d-setup`, `/printcestractur:3d-full`.
 
 Claude asks for anything missing, shows a concept, builds it, checks it and gives you the test pieces first. Print those, then report back:
 
@@ -56,5 +64,6 @@ Claude asks for anything missing, shows a concept, builds it, checks it and give
 |---|---|
 | A command is not found | Start a new chat, and check that the plugin is turned on |
 | Claude cannot see Fusion | Open Fusion, check the connector, then ask again |
-| Lessons are not remembered | Connect the `3D Print Brain` folder to this chat |
+| Lessons are not remembered | Add the `3D Print Brain` folder to this chat |
+| You bought a new printer or nozzle | Run `/3d-setup` again. It updates your notes and keeps the rest |
 | Mesh check does not run | Ask Claude to review the files by hand and list what was not checked |

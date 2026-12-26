@@ -1,5 +1,5 @@
 ---
-name: filament-pla
+name: "filament-pla"
 description: "PLA in every form - Basic, Matte, Silk, Tough, high-speed, high-temperature, translucent, glow, wood, metal, foaming and PLA-CF. Use whenever someone picks, buys, prints or troubleshoots PLA, asks for a PLA colour or SKU, or designs a decorative part, prototype or indoor fixture that could be PLA."
 ---
 

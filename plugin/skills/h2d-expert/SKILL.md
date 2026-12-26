@@ -1,5 +1,5 @@
 ---
-name: h2d-expert
+name: "h2d-expert"
 description: "Bambu Lab H2D specialist - the large two-nozzle H series printer, also covering the H2D Pro. Covers limits per nozzle mode, left and right nozzle rules, clean supports and two-material parts, chamber heat, AMS and Filament Track Switch, TPU, laser and cutting, slicing, maintenance and known issues. Use for any question or job on an H2D, H2D Combo, H2D Laser or H2D Pro, for Bambu Studio settings on it, or when a design must fit or be sliced for the H2D."
 ---
 

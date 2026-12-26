@@ -1,5 +1,5 @@
 ---
-name: p1s-expert
+name: "p1s-expert"
 description: "Bambu Lab P1S specialist - build limits and the blocked corner, lid and door rules, chamber warmth, hardened upgrades, AMS, plates, slicing, quality, speed, maintenance and faults. Use for any question or job on a P1S or P1S Combo, for Bambu Studio settings on it, when a design must fit or be sliced for the P1S, when someone wants to print carbon or glass fibre on one, or asks whether to upgrade it."
 ---
 

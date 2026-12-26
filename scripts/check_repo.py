@@ -81,9 +81,9 @@ for folder in sorted((PLUGIN / "skills").iterdir()):
         continue
     names.add(folder.name)
     skill = folder / "SKILL.md"
-    head = re.match(r"---\nname: (.+)\ndescription: (\".+\")\n---\n", skill.read_text(encoding="utf-8")) if skill.exists() else None
+    head = re.match(r"---\nname: \"(.+)\"\ndescription: (\".+\")\n---\n", skill.read_text(encoding="utf-8")) if skill.exists() else None
     if not head:
-        errors.append(f"{folder.name}: SKILL.md missing, or its header is not name + one-line description in double quotes")
+        errors.append(f"{folder.name}: SKILL.md missing, or its header is not a name and a one-line description, both in double quotes")
         continue
     if head[1] != folder.name:
         errors.append(f"{folder.name}: name in header is {head[1]}")

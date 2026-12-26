@@ -1,5 +1,5 @@
 ---
-name: p2s-expert
+name: "p2s-expert"
 description: "Bambu Lab P2S specialist - build limits, cooling and heating airflow modes, PETG airflow fixes, chamber warmth, servo extruder, quick-swap nozzles, AMS 2 Pro and AMS HT, plates, slicing, quality, speed, maintenance and known issues. Use for any question or job on a P2S or P2S Combo, for Bambu Studio settings on it, when a design must fit or be sliced for the P2S, or when comparing it with the P1S or X2D."
 ---
 
@@ -13,7 +13,7 @@ An enclosed single-nozzle CoreXY printer that switches its own airflow between c
 |---|---|
 | Build volume | 256 × 256 × 256 mm; one hands-on review reports no blocked corner, so confirm in Bambu Studio for edge-to-edge parts |
 | Nozzle / bed | 300 / 110 °C |
-| Chamber | No heater; Bambu calls it "50 °C chamber ready" |
+| Chamber | No heater; Bambu advertises readiness for 50 °C inside |
 | Stock nozzle | 0.4 mm hardened steel with hardened gears; 0.2, 0.6 and 0.8 mm available |
 | Peak flow | 40 mm³/s in Bambu's test with ABS at 280 °C |
 | Top speed / acceleration | 600 mm/s, 20,000 mm/s² |

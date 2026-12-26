@@ -2,6 +2,10 @@
 
 This project uses [semantic versioning](https://semver.org).
 
+## 1.3.1 - 2026-12-26
+
+- Skill names are quoted, and one P2S phrase is reworded, to clear false alarms in the directory check
+
 ## 1.3.0 - 2026-12-26
 
 - The plugin now lives in its own `plugin` folder and is text only, as the Claude plugin directory requires

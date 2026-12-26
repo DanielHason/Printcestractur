@@ -1,5 +1,5 @@
 ---
-name: product-designer
+name: "product-designer"
 description: "Consumer product design for 3D printing - shapes, ergonomics, assembly, splitting parts, joints, print orientation and version planning. Use whenever someone describes an object they want, shares inspiration photos or a link, asks for concepts or improvements, or says a design looks blunt, is hard to assemble or needs to be split, even if they never say \"design\"."
 ---
 

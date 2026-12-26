@@ -1,5 +1,5 @@
 ---
-name: filament-pet-cf
+name: "filament-pet-cf"
 description: "PET-CF, PET-GF and plain PET filament. Use whenever someone picks, buys, prints or troubleshoots PET-CF, compares it with PETG-CF or PA-CF, asks for its SKU, or needs a stiff, precise, heat-resistant part that must not change with humidity."
 ---
 

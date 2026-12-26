@@ -1,5 +1,5 @@
 ---
-name: 3d-qc-cycle
+name: "3d-qc-cycle"
 description: "Runs QC on an existing 3D design, fixes what it finds, re-checks and saves the lessons. Use when someone already has a model or print files and wants them checked, improved, revised or made ready to print, or types /3d-qc-cycle."
 ---
 

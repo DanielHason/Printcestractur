@@ -1,5 +1,5 @@
 ---
-name: 3d-full
+name: "3d-full"
 description: "Full 3D-printing workflow from idea to print-ready files - brief, lessons, measurements, design, strength, QC, revisions, saved lessons and final export. Use when someone wants a complete product designed end to end for a Bambu Lab printer, or types /3d-full."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: 3d-orchestrator
+name: "3d-orchestrator"
 description: "Runs a 3D-printing job from idea to print-ready files by choosing the right specialist skills, passing work between them and enforcing the checks. Use whenever someone wants something designed, modelled, revised or printed on a Bambu Lab printer and the job needs more than one specialist, or when it is unclear which 3D skill applies. Start here for \"make me a holder / riser / case / bracket / organiser\" requests."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: a1-mini-expert
+name: "a1-mini-expert"
 description: "Bambu Lab A1 mini specialist - the compact 180 mm open printer. Covers small-bed limits, the 80 °C bed, splitting larger designs, desk clearance, AMS lite and AMS rules, plates, slicing, speed, maintenance and faults. Use for any question or job on an A1 mini or A1 mini Combo, for Bambu Studio settings on it, when a design must fit a 180 mm bed, or when someone asks whether the mini can print a material. For the full-size A1 use a1-expert."
 ---
 

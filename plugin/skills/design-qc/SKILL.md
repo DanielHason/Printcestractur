@@ -1,5 +1,5 @@
 ---
-name: design-qc
+name: "design-qc"
 description: "Independent quality control before anything goes to a 3D printer - fit, printability, strength, usability, assembly, safety, finish and files, with a clear PASS or FAIL. Always run it before sending or exporting final print files, after every revision, and whenever someone asks to check, review, audit or approve a printable design."
 ---
 

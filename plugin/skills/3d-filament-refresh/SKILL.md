@@ -1,5 +1,5 @@
 ---
-name: 3d-filament-refresh
+name: "3d-filament-refresh"
 description: "Updates the filament catalogues with new colours, SKUs, products and discontinued items for Bambu Lab, Polymaker, eSUN, SUNLU, Overture, Elegoo and Prusament. Use when someone types /3d-filament-refresh, says a colour or SKU is missing or outdated, wants a new brand added, or when a catalogue is more than three months old and someone is about to buy."
 ---
 

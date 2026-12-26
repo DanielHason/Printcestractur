@@ -1,5 +1,5 @@
 ---
-name: 3d-feedback
+name: "3d-feedback"
 description: "Turns real print results into fixes and lessons, from photos, measurements and comments. Use when someone reports how a print came out, shares photos or caliper readings of a printed part, says it is loose, tight, warped or perfect, or types /3d-feedback."
 ---
 

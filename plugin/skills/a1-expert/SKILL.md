@@ -1,5 +1,5 @@
 ---
-name: a1-expert
+name: "a1-expert"
 description: "Bambu Lab A1 specialist - the full-size open bed-slinger. Covers build limits, tall-part wobble, desk clearance, AMS lite and AMS rules, plates, slicing, quality, speed, maintenance, recall checks and faults. Use for any question or job on an A1 or A1 Combo, for Bambu Studio settings on it, when a design must fit or be sliced for the A1, or when someone wants to print ABS, nylon or fibre on one. For the smaller A1 mini use a1-mini-expert."
 ---
 

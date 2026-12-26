@@ -1,6 +1,6 @@
 {
   "name": "printcestractur",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "3D-printing specialists for Claude: product design, Autodesk Fusion, filaments, Bambu Lab printers, strength checks, QC and a private second brain.",
   "author": { "name": "DanielHason", "url": "https://github.com/DanielHason" },
   "homepage": "https://github.com/DanielHason/Printcestractur",

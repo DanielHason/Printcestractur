@@ -1,5 +1,5 @@
 ---
-name: measure-and-fit
+name: "measure-and-fit"
 description: "Guards every size in a 3D design - marks it as measured, official or estimated, sets clearances, plans measuring and blocks big prints that rest on guesses. Use whenever a part must fit a real object, someone asks what tolerance or clearance to use, dimensions come from a web page, photo or drawing, or a printed part is too tight or too loose."
 ---
 

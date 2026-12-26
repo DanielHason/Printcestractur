@@ -1,5 +1,5 @@
 ---
-name: filament-petg
+name: "filament-petg"
 description: "PETG in every form - Basic, HF and high-speed, Matte, Translucent, PETG-CF, PETG-GF, V0 flame-retardant, plus PCTG and CPE. Use whenever someone picks, buys, prints or troubleshoots PETG, asks for a PETG colour or SKU, or needs a tough functional part that PLA cannot handle."
 ---
 

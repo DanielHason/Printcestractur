@@ -1,5 +1,5 @@
 ---
-name: 3d-setup
+name: "3d-setup"
 description: "First-time setup for Printcestractur - learns the user's printer, nozzles, AMS and filaments, and creates their private second brain folder for them. Use right after the plugin is installed, when someone says \"set me up\", \"set up my second brain\" or \"I have a new printer\", asks how to start, or types /3d-setup."
 ---
 

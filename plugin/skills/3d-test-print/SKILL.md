@@ -1,5 +1,5 @@
 ---
-name: 3d-test-print
+name: "3d-test-print"
 description: "Plans small, quick test prints that prove fit and joints before large parts are printed. Use before any long or expensive print, when sizes are estimated, when a new filament or joint is used, or when someone types /3d-test-print or asks what to print first."
 ---
 

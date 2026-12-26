@@ -1,5 +1,5 @@
 ---
-name: h2c-expert
+name: "h2c-expert"
 description: "Bambu Lab H2C specialist - the large H series printer with the Vortek system, a fixed left hotend plus a rack of up to six swapping induction hotends. Covers limits per nozzle, hotend planning, left and right material rules, chamber heat, AMS connection, TPU, slicing, waste, laser and cutting, maintenance and known issues. Use for any question or job on an H2C, for planning multi-colour or multi-material prints on one, for Bambu Studio settings on it, or when a design must fit the H2C."
 ---
 

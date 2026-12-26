@@ -1,5 +1,5 @@
 ---
-name: x1c-expert
+name: "x1c-expert"
 description: "Bambu Lab X1 Carbon (X1C) specialist - the former flagship, now out of production. Covers build limits and the blocked corner, lid and door rules, bed heat by mains voltage, Micro Lidar, fibre filament, AMS, slicing, maintenance, used-buying checks and support dates. Use for any question or job on an X1C or X1 Carbon Combo, for Bambu Studio settings on it, when a design must fit or be sliced for it, or when someone asks whether to keep, buy or replace one."
 ---
 

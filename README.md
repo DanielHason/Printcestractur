@@ -100,18 +100,18 @@ One shared page covers Bambu Studio by version for all of them. Each guide cover
 ## What makes it careful
 
 - **Every size has a source.** Measured, official or estimated. Large prints do not go ahead on guesses.
-- **QC works on the real files.** A bundled script checks watertightness, bed fit, thin walls and unsupported spans.
+- **QC works on the real files.** Exported files are checked for watertightness, bed fit, thin walls and unsupported spans.
 - **Filament data is dated.** Colours and SKUs for Bambu Lab, Polymaker, eSUN, SUNLU, Overture, Elegoo and Prusament show when they were last updated, and gaps are shown as gaps.
 - **It learns.** Your results are saved in a folder you own and override the general advice.
 
 ## Your second brain stays private
 
-Lessons, measurements and project notes live in a folder on your computer. `/3d-setup` creates it for you, so there is nothing to copy. You can see what it starts with in the [empty template](brain-template/START-HERE.md). Please do not commit your own notes here.
+Lessons, measurements and project notes live in a folder on your computer. `/3d-setup` creates it for you, so there is nothing to copy. You can see what it starts with in the [empty template](plugin/brain-template/START-HERE.md). Please do not commit your own notes here.
 
 ## Good to know
 
 - Fusion modelling needs Autodesk Fusion with its connector enabled in Claude. Without it, Claude can still plan, advise and check exported files.
-- The check scripts need Python 3 with numpy and scipy. Claude runs them for you where it can.
+- The plugin itself is text only: no programs, no services, nothing collected. Two optional [check tools](tools/README.md) make mesh and strength checks faster and repeatable.
 - P3C, H3C and A2L advice is based on published specifications and early reviews, because these printers are new.
 - Settings are starting points. Confirm colours, SKUs and stock on the maker's store before you buy.
 - Do not use printed parts where failure could hurt someone without proper engineering and testing.
@@ -122,6 +122,6 @@ Corrections, brands and printers are welcome: see [CONTRIBUTING.md](CONTRIBUTING
 
 ## Credits and licence
 
-[MIT](LICENSE). Filament data from [Open Filament Database](https://openfilamentdatabase.org), used under its MIT licence: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE). Filament data from [Open Filament Database](https://openfilamentdatabase.org), used under its MIT licence: see [THIRD_PARTY_NOTICES.md](plugin/THIRD_PARTY_NOTICES.md).
 
 This is an independent project. It is not affiliated with or endorsed by Bambu Lab, Autodesk, Anthropic or any filament maker. Product names belong to their owners.

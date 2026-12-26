@@ -1,4 +1,4 @@
-"""Self-checks for the bundled scripts. Run: python3 tests/test_scripts.py"""
+"""Self-checks for the check tools. Run: python3 tests/test_scripts.py"""
 import pathlib
 import struct
 import subprocess
@@ -6,8 +6,8 @@ import sys
 import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MESH = ROOT / "skills/design-qc/scripts/mesh_check.py"
-FEM = ROOT / "skills/strength-check/scripts/fem_check.py"
+MESH = ROOT / "tools/mesh_check.py"
+FEM = ROOT / "tools/fem_check.py"
 FACES = [(0, 2, 1), (0, 3, 2), (4, 5, 6), (4, 6, 7), (0, 1, 5), (0, 5, 4), (1, 2, 6), (1, 6, 5),
          (2, 3, 7), (2, 7, 6), (3, 0, 4), (3, 4, 7)]
 

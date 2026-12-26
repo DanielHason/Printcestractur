@@ -6,7 +6,6 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      # Version 6.0.3 or later is needed for this SHA-256 repository
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
         with:
@@ -16,4 +15,4 @@ jobs:
       - run: python3 tests/test_scripts.py
       - run: npm install --global @anthropic-ai/claude-code
       - name: Plugin directory checks
-        run: claude plugin validate . --profile directory --strict
+        run: claude plugin validate ./plugin --profile directory --strict

@@ -2,8 +2,11 @@
 
 This project uses [semantic versioning](https://semver.org).
 
-## Unreleased
+## 1.3.0 - 2026-12-26
 
+- The plugin now lives in its own `plugin` folder and is text only, as the Claude plugin directory requires
+- The mesh and strength scripts moved to `tools`, as an optional download. The skills now explain how to do both checks without them
+- Skill descriptions are quoted, so every reader understands them the same way
 - Plugin icon
 - GitHub check now includes the plugin directory rules
 

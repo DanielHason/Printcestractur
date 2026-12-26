@@ -5,7 +5,7 @@ Usage:
     git clone --depth 1 https://github.com/OpenFilamentCollective/open-filament-database
     python3 scripts/build_catalogs.py path/to/open-filament-database
 
-Writes skills/filament-*/references/catalog-<brand>.md. Standard library only.
+Writes plugin/skills/filament-*/references/catalog-<brand>.md. Standard library only.
 """
 import json
 import pathlib
@@ -76,7 +76,7 @@ def main():
     date = subprocess.run(["git", "-C", str(db), "log", "-1", "--format=%cs"],
                           capture_output=True, text=True).stdout.strip() or "unknown"
     for skill, materials in SKILLS.items():
-        refs = ROOT / "skills" / skill / "references"
+        refs = ROOT / "plugin/skills" / skill / "references"
         refs.mkdir(parents=True, exist_ok=True)
         for old in refs.glob("catalog-*.md"):
             old.unlink()

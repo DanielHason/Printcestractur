@@ -12,6 +12,7 @@ import sys
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+PLUGIN = ROOT / "plugin"
 SELF = pathlib.Path(__file__).resolve()
 errors = []
 
@@ -75,18 +76,23 @@ for f in files:
             errors.append(f"{rel}: broken link {target}")
 
 names = set()
-for folder in sorted((ROOT / "skills").iterdir()):
+for folder in sorted((PLUGIN / "skills").iterdir()):
     if not folder.is_dir():
         continue
     names.add(folder.name)
     skill = folder / "SKILL.md"
-    head = re.match(r"---\nname: (.+)\ndescription: (.+)\n---\n", skill.read_text(encoding="utf-8")) if skill.exists() else None
+    head = re.match(r"---\nname: (.+)\ndescription: (\".+\")\n---\n", skill.read_text(encoding="utf-8")) if skill.exists() else None
     if not head:
-        errors.append(f"{folder.name}: SKILL.md missing, or its header is not name + one-line description")
+        errors.append(f"{folder.name}: SKILL.md missing, or its header is not name + one-line description in double quotes")
         continue
     if head[1] != folder.name:
         errors.append(f"{folder.name}: name in header is {head[1]}")
-    if len(head[2]) > 1024 or re.search(r"[<>]|: |^[\"'\[{]", head[2]):
+    try:
+        about = json.loads(head[2])
+    except ValueError:
+        errors.append(f"{folder.name}: quotes inside the description need a backslash")
+        continue
+    if len(about) > 1024 or re.search(r"[<>]", about):
         errors.append(f"{folder.name}: description too long, or has characters that break the header")
     if len(skill.read_text(encoding="utf-8").splitlines()) > 500:
         errors.append(f"{folder.name}: SKILL.md is over 500 lines")
@@ -105,8 +111,8 @@ def section(text, start):
 
 # every printer skill must be connected everywhere a printer matters
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
-index = (ROOT / "skills/3d-orchestrator/references/printers.md").read_text(encoding="utf-8")
-setup = (ROOT / "skills/product-designer/references/setup.md").read_text(encoding="utf-8")
+index = (PLUGIN / "skills/3d-orchestrator/references/printers.md").read_text(encoding="utf-8")
+setup = (PLUGIN / "skills/product-designer/references/setup.md").read_text(encoding="utf-8")
 family_members = {re.sub(r" \(.*?\)", "", x).strip()
                   for row in re.findall(r"^\| [^|]+ \| ([^|]+) \|$", section(index, "## Hotend families"), re.M)
                   for x in row.split(",")}
@@ -116,7 +122,7 @@ for name in sorted(n for n in names if n.endswith("-expert") and n != "fusion-ex
     if not label:
         errors.append(f"printer index has no row for {name}")
         continue
-    if not (ROOT / "skills" / name / "references/nozzles-and-upgrades.md").exists():
+    if not (PLUGIN / "skills" / name / "references/nozzles-and-upgrades.md").exists():
         errors.append(f"{name}: no nozzles-and-upgrades reference")
     if f"**{label}:**" not in setup:
         errors.append(f"setup.md has no questions for the {label}")
@@ -124,13 +130,30 @@ for name in sorted(n for n in names if n.endswith("-expert") and n != "fusion-ex
         errors.append(f"README printer table has no row for the {label}")
     if label not in family_members:
         errors.append(f"printer index: {label} is in no hotend family")
-    for f in sorted((ROOT / "skills").glob("filament-*/SKILL.md")):
+    for f in sorted((PLUGIN / "skills").glob("filament-*/SKILL.md")):
         fit = section(f.read_text(encoding="utf-8"), "## Printer fit")
         if not re.search(rf"^\| {re.escape(label)}(?: main nozzle| left nozzle)? \|", fit, re.M):
             errors.append(f"{f.parent.name}: no Printer fit row for the {label}")
 errors += [f"README.md does not mention {n}" for n in sorted(names) if n not in readme]
-for name in ("plugin.json", "marketplace.json"):
-    json.loads((ROOT / ".claude-plugin" / name).read_text(encoding="utf-8"))
+json.loads((PLUGIN / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
+json.loads((ROOT / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
+
+# the plugin directory accepts text and pictures only from organisations that are not verified
+weight = 0
+for f in files:
+    if PLUGIN not in f.parents:
+        continue
+    rel = f.relative_to(ROOT)
+    if f.suffix not in {".md", ".json", ".png"} and f.name != "LICENSE":
+        errors.append(f"{rel}: file type not allowed in the plugin folder")
+    if f.suffix != ".png":
+        weight += f.stat().st_size
+        if f.read_bytes().startswith(b"#!"):
+            errors.append(f"{rel}: programs are not allowed in the plugin folder")
+if weight > 500 * 1024:
+    errors.append(f"plugin folder holds {weight // 1024} KiB of text; the limit is 500")
+if (PLUGIN / "LICENSE").read_bytes() != (ROOT / "LICENSE").read_bytes():
+    errors.append("plugin/LICENSE differs from LICENSE")
 
 if "--online" in sys.argv:
     for url in sorted(links):
@@ -142,5 +165,5 @@ if "--online" in sys.argv:
 
 for e in errors:
     print("ERROR", e)
-print(f"{len(names)} skills, {len(files)} files, {len(links)} web links, {len(errors)} errors")
+print(f"{len(names)} skills, {len(files)} files, {len(links)} web links, plugin text {weight // 1024} of 500 KiB, {len(errors)} errors")
 sys.exit(1 if errors else 0)

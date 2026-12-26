@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "printcestractur",
-      "source": "./",
+      "source": "./plugin",
       "description": "30 specialist skills and 6 workflows that take a 3D-printed product from idea to checked, print-ready files."
     }
   ]
